@@ -62,7 +62,7 @@ ok &= p_ok
 
 expect = json.load(open("controls/EXPECT.json"))
 for f, lines in sorted(expect.items()):
-    rc, out = run(["lake", "env", "lean", f])
+    rc, out = run(["lake", "env", "lean", "-DmaxErrors=100000", f])   # Lean stops at 100 errors by default
     got_lines = sorted({int(m.group(1)) for m in re.finditer(r"^" + re.escape(f) + r":(\d+):\d+: error", out, re.M)})
     c_ok = rc != 0 and got_lines == sorted(lines)
     res["steps"]["control:" + f] = {"ok": c_ok, "rc": rc, "error_lines": got_lines, "want": sorted(lines)}

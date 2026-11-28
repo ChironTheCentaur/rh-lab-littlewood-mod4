@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/HadamardProduct.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Hadamard's product for ξ (Davenport, Multiplicative Number Theory, ch. 12, (5)):
 
   ξ(s) = ξ(0) · e^{Bs} · ∏_ρ (1 − s/ρ) e^{s/ρ},   ξ(0) = 1/2,  B = −(1 + γ/2 − ½ log 4π),

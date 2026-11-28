@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/Corollaries.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Corollaries of Riemann–von Mangoldt (LeanClassics.RvM) and zeta23's Theorem A.
 
 * `zeroCount_isEquivalent`: N(T) ~ (T/2π) log T (the asymptotic form of von Mangoldt's formula).

@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/SBMGenBase.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Sekatskii–Beltraminelli–Merlini on a general line Re s = b, 1/2 ≤ b < 1: the estimates that the
 b = 1/2 proof (`BSYMono`, `BSYLower`) takes from RH, re-proved from the weaker hypothesis
 

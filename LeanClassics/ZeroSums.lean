@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/ZeroSums.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Classical sums over the nontrivial zeros ρ = β + iγ (γ > 0, counted with multiplicity), consequences
 of the zero count:
 * `summable_mult_div_im_sq`: ∑ m_ρ / γ² converges (from the local count N(t, t+1] = O(log t));

@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/BSYBound.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 A polynomial bound for (s − 1)ζ(s) on Re s ≥ 1/2, and the resulting majorant for log‖g‖ near the
 unit circle (Balazard–Saias–Yor criterion, boundary step).
 

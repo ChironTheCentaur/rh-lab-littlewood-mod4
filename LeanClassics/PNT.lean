@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/PNT.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 The prime number theorem with de la Vallée Poussin-type error, in the forms the RH map cites.
 
 zeta23 vendors PNT+'s `MediumPNT` (ψ(x) − x = O(x·exp(−c (log x)^{1/10})), sorry-free; it shows only

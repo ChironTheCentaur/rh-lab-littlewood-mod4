@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/SBMDisc.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Merlini's criterion (Sekatskii–Beltraminelli–Merlini, Theorems 2 and 3 at b = 1/2), the disc side.
 
 For c > 0 and δ ≥ 0 the affine map A(s) = 1/2 + δ + c (s − 1/2) takes the half-plane Re s > 1/2 onto

@@ -1,3 +1,9 @@
+/-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/ChebyshevMod4Ingham.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
 import LeanClassics.ChebyshevMod4EF
 import LeanClassics.PiLiFejer
 import LeanClassics.ZetaNearReal

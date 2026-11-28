@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/Lindelof.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Lindelöf (1908), the convexity bound: for 0 ≤ σ ≤ 1 and |t| ≥ 3,
 
   |ζ(σ + it)| ≤ C · |t|^{(1−σ)/2} · log|t|,     in particular |ζ(1/2 + it)| ≪ |t|^{1/4} log|t|.

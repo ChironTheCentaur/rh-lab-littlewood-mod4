@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/SBM.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 **Merlini's criterion** (Sekatskii, Beltraminelli, Merlini, *A few equalities involving integrals of
 the logarithm of the Riemann ζ-function and equivalent to the Riemann hypothesis I*, arXiv:0806.1596,
 Theorems 2 and 3 with b = 1/2; Theorem 2 is credited there to Merlini). For every real a > 0:

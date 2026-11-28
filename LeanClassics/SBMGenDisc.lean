@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/SBMGenDisc.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Sekatskii–Beltraminelli–Merlini on a general line Re s = b, the disc side: `SBMDisc`'s two RH steps
 (the two-sided majorant and the exact Jensen identity on the shifted circle) from `ZeroFreeRight b`.
 With δ > b − 1/2 the map A(s) = 1/2 + δ + c(s − 1/2) sends the closed disc (via `toS`) into

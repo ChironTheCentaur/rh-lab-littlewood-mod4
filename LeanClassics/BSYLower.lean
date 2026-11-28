@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/BSYLower.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Under RH, (s − 1)ζ(s) is bounded below by a negative power of |s| on each half-plane Re s ≥ 1/2 + δ
 (Balazard–Saias–Yor criterion, step RH ⇒ I = 0).
 

@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/BSYJensen.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 The Balazard–Saias–Yor criterion, Jensen form at every radius below 1.
 
 Balazard, Saias and Yor (*Notes sur la fonction ζ de Riemann, 2*, Adv. Math. 143 (1999)) prove

@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/RiemannVonMangoldt.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 The Riemann–von Mangoldt formula (von Mangoldt 1905):
 
   N(T) = (T / 2π) log (T / 2π) − T / 2π + O(log T),

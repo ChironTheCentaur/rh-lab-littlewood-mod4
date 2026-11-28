@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/LiouvilleRH.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 RH holds iff Liouville's L(N) = ∑_{n ≤ N} λ(n) = O(N^{1/2+ε}) for every ε > 0 (Mathlib's `liouville`).
 
 Both directions reduce to Littlewood's criterion for M(N) = ∑_{n ≤ N} μ(n) (`MertensRH`) through two

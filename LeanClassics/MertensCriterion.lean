@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/MertensCriterion.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Littlewood's criterion (1912), the sufficient direction: if the Mertens function satisfies
 M(x) = ∑_{n ≤ x} μ(n) = O(x^{1/2+ε}) for every ε > 0, then the Riemann hypothesis holds
 (Mathlib's `RiemannHypothesis`).

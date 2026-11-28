@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/BSYIff.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 **The Balazard–Saias–Yor criterion.**
 
   RH  ⇔  ∫_ℝ log|ζ(1/2 + it)| / (1/4 + t²) dt = 0,

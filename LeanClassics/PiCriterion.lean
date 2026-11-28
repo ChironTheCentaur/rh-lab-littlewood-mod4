@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/PiCriterion.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 The prime-counting forms of the ψ criterion. Under RH, θ(x) = x + O(x^{1/2+ε}) and
 π(x) = Li(x) + O(x^{1/2+ε}) for every ε > 0, with Li(x) = ∫₂ˣ dt/log t; conversely either bound for
 every ε > 0 implies RH.

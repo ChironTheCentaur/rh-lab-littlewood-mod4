@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/MoebiusLSeries.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Littlewood (1912): under RH, ∑_{n ≥ 1} μ(n)/n^s converges to 1/ζ(s) for every s with
 Re s > 1/2, s ≠ 1; conversely this convergence implies RH. (At s = 1 the series converges to 0,
 von Mangoldt's theorem `MoebiusSum`, while Mathlib's `riemannZeta 1` is a finite junk value.)

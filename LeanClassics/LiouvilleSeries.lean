@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/LiouvilleSeries.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 RH holds iff ∑_{n ≥ 1} λ(n)/n^σ converges for every real σ > 1/2 (Mathlib's `liouville`).
 
 The general statement: for a real sequence a with a(0) = 0 and A(N) = ∑_{n ≤ N} a(n),

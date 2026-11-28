@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/MoebiusSeries.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Littlewood (1912): RH holds iff ∑_{n ≥ 1} μ(n)/n^σ converges for every real σ > 1/2.
 
 Both directions are Abel summation against Littlewood's criterion (`MertensRH`). Write

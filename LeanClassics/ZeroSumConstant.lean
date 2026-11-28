@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/ZeroSumConstant.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 The classical constant in the Hadamard product of ξ (Davenport, Multiplicative Number Theory, ch. 12):
 
   ∑_ρ m_ρ · Re(1/ρ) = 1 + γ/2 − (1/2) log 4π   (≈ 0.0230957),

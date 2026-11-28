@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/SBMGen.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 **Sekatskii–Beltraminelli–Merlini, Theorems 2, 3 and 4 on every line Re s = b, 1/2 ≤ b < 1**
 (S. K. Sekatskii, S. Beltraminelli, D. Merlini, *A few equalities involving integrals of the logarithm
 of the Riemann ζ-function and equivalent to the Riemann hypothesis I*, arXiv:0806.1596; Theorem 2 is

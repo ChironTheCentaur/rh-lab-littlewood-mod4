@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/Lagarias.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Lagarias's positivity criterion (1999): RH holds if and only if Re ξ'/ξ(s) > 0 for every s with
 Re s > 1/2 at which ξ(s) ≠ 0, where ξ(s) = s(s − 1)/2 · Λ₀(s) + 1/2 is Riemann's ξ-function
 (Mathlib's `completedRiemannZeta₀`; this equals ½ s(s − 1) π^{−s/2} Γ(s/2) ζ(s)).

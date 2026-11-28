@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/SalemConverse.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Salem's criterion (1953), the converse direction: RH ⇒ Salem's condition.
 
 Salem (C. R. Acad. Sci. Paris 236 (1953) 1127–1128): RH holds iff, for every 1/2 < σ < 1, the integral equation

@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/RHZetaBounds.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Under the Riemann hypothesis, ζ(s) and 1/ζ(s) are both O(|t|^ε) on each line Re s = σ with
 1/2 < σ ≤ 1 (Littlewood 1912; Titchmarsh, *The Theory of the Riemann Zeta-Function*, §14.2).
 

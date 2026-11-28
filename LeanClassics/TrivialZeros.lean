@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/TrivialZeros.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Riemann (1859): outside the critical strip 0 < Re s < 1 the only zeros of ζ are the trivial zeros
 −2, −4, −6, …. Mathlib proves that the trivial zeros are zeros (`riemannZeta_neg_two_mul_nat_add_one`)
 but not that there are no others.

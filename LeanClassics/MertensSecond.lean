@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/MertensSecond.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Mertens' first and second theorems over primes:
   ∑_{p ≤ x} log p / p = log x + O(1),
   ∑_{p ≤ x} 1/p = log log x + B + O(1/log x) for a constant B.

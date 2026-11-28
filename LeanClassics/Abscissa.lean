@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/Abscissa.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 The zero abscissa Θ = sup {Re ρ : ζ(ρ) = 0} and criteria for `Θ ≤ b` that hold for **every real b**.
 
 Most RH criteria in this library are the b = 1/2 slice of a statement "ζ has no zero with Re s > b ⇔ X_b"

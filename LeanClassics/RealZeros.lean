@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/RealZeros.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 ζ has no zeros on the real segment (0, 1): in fact Re ζ(σ) ≤ 1 − 1/(1 − σ) < 0 there.
 
 From the Euler–Maclaurin form (`riemannZeta0` with N = 1, PrimeNumberTheoremAnd as vendored in zeta23):

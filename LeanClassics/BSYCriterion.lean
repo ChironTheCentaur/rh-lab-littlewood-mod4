@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/BSYCriterion.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 The Balazard–Saias–Yor integral over the critical line: integrability, the identity with the boundary
 circle average, the lower bound by the zeros off the line, and "integral ≤ 0 ⇒ RH".
 

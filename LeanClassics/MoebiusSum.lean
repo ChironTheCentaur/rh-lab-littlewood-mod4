@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/MoebiusSum.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 von Mangoldt (1897): ∑_{n ≥ 1} μ(n)/n = 0, i.e. m(N) = ∑_{n ≤ N} μ(n)/n → 0, from Landau's M(N) = o(N).
 
 Proof. ∑_{d ≤ N} μ(d)⌊N/d⌋ = 1 gives N·m(N) = 1 + ∑_{d ≤ N} μ(d){N/d}. Fix K and split at a = ⌊N/K⌋:

@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/VonKochSharp.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 von Koch (1901), sharp form: under the Riemann hypothesis, ψ(x) = x + O(√x log² x).
 
 Proof. The same test function as `VonKoch` (k(u) = e^{u/2} s(2u)(1 − s((u − a)/η)), a = log x or

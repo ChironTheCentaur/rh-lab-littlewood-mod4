@@ -1,4 +1,10 @@
 /-
+Copyright (c) 2026 ChironTheCentaur (GitHub). Released under the Apache License, Version 2.0,
+as described in the file LICENSE.
+Authors: ChironTheCentaur
+Source: problems/lean_classics/LeanClassics/XiMonotone.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
+-/
+/-
 Sondow–Dumitrescu (2010): RH holds if and only if, for every t, the modulus |ξ(σ + it)| is strictly
 increasing in σ on (1/2, ∞). The "if" direction is proved here from plain monotonicity (weaker), the
 "only if" direction gives strict monotonicity.
