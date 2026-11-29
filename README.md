@@ -73,7 +73,7 @@ python3 check.py
 
 It runs `lake exe cache get` and `lake build` (every module, not only those the root reaches), then:
 
-* `AxiomAudit.lean`: 265 `#print axioms` lines, one per declaration of the mod-4 development. PASS needs
+* `AxiomAudit.lean`: 225 `#print axioms` lines, one per declaration of the mod-4 development. PASS needs
   every one to report only standard axioms, and the set of reported names to equal the set listed.
 * `PlantedSorry.lean`: a planted `sorry` that the audit must report as `sorryAx`, so the audit is shown able to fail.
   (Lean exits 0 on a theorem that uses `sorry`; the check reads the axioms, not the exit code.)
