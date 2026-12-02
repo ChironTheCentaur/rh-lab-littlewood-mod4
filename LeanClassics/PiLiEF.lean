@@ -4,10 +4,14 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/PiLiEF.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.PiLiPrime
-import LeanClassics.Cramer
-import LeanClassics.SelbergGamma
-import Zeta23.Taper.Decay
+module
+
+public import LeanClassics.PiLiPrime
+public import LeanClassics.Cramer
+public import LeanClassics.SelbergGamma
+public import Zeta23.Taper.Decay
+
+
 
 /-!
 # The explicit formula for Ingham's test function
@@ -23,6 +27,8 @@ tends to `0` as `v → ∞` (the Γ-term by the Riemann–Lebesgue lemma). Hence
 
   `Re Z(v) ≥ −B` for all large `v`, with `B` independent of `δ`.
 -/
+
+@[expose] public section
 
 open MeasureTheory Complex Set Filter Topology
 open scoped Real

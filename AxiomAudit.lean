@@ -1,4 +1,9 @@
-import LittlewoodMod4
+module
+
+public import LittlewoodMod4
+
+
+@[expose] public section
 
 #print axioms LeanClassics.ChebyshevMod4.primeCountingMod
 #print axioms LeanClassics.ChebyshevMod4.chebyshevModFourLeadSet

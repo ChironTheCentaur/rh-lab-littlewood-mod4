@@ -4,10 +4,14 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/LiCriterion.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.ZeroSumConstant
-import LeanClassics.HadamardProduct
-import LeanClassics.TrivialZeros
-import LeanClassics.ZeroSums
+module
+
+public import LeanClassics.ZeroSumConstant
+public import LeanClassics.HadamardProduct
+public import LeanClassics.TrivialZeros
+public import LeanClassics.ZeroSums
+
+
 
 /-
 Li's criterion (X.-J. Li, J. Number Theory 65 (1997) 325–333), in the zero-sum form of Bombieri and
@@ -41,6 +45,7 @@ are at most (n + n²(1 + δ)ⁿ)/|ρ|²; the remaining finitely many are at most
 compactness of the torus, infinitely many n have Re((w/M)ⁿ) ≥ 1/2 for every ρ ∈ S, and for such n
 the S-terms are at most 1 − Mⁿ/2, which beats the rest: λ_n < 0.
 -/
+@[expose] public section
 
 open Complex Filter Topology
 

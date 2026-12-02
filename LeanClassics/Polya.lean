@@ -4,10 +4,15 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/Polya.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.LandauNonneg
-import LeanClassics.LiouvilleLSeries
-import LeanClassics.ZetaContinuation
-import LeanClassics.RealZeros
+module
+
+public import LeanClassics.LandauNonneg
+public import LeanClassics.LiouvilleLSeries
+public import LeanClassics.ZetaContinuation
+public import LeanClassics.RealZeros
+
+
+@[expose] public section
 
 open Complex Filter Topology LSeries
 open ArithmeticFunction (liouville)

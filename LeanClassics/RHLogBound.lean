@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/RHLogBound.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.RHLindelof
+module
+
+public import LeanClassics.RHLindelof
+
+
 
 /-!
 # Under RH, `ζ(σ + it)^{±1} = O(exp((log t)^{2 − 2σ + ε}))` for `1/2 < σ < 1`
@@ -25,6 +29,8 @@ three circles (`RHLindelof.three_circles`) at `r₂ = σ₁ − σ` gives
 `|J| ≪ (log t)^θ`, `θ = log(r₂/r₁)/log(r₃/r₁) ≤ (r₂ − r₁)(r₃)/((r₃ − r₁) r₁)`, and with
 `r₂ − r₁ = 1 + η − σ`, `r₃ − r₁ = 1/2`, `η ≤ ε/8` and `r₁ ≥ 1/ε` this is at most `2 − 2σ + ε`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

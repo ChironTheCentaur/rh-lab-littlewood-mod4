@@ -16,8 +16,13 @@ s. Hence F(s) = ∑ M(n)(n^{−s} − (n+1)^{−s}) is holomorphic on Re s > 1/2
 there, and F = 1/ζ on Re s > 1 (absolute convergence). The identity theorem gives F = (s − 1)/ζ₁(s)
 = 1/ζ(s) on Re s > 1/2, s ≠ 1. The converse is `MoebiusSeries` (real σ, with σ = 1 from `MoebiusSum`).
 -/
-import LeanClassics.MoebiusSeries
-import LeanClassics.MoebiusSum
+module
+
+public import LeanClassics.MoebiusSeries
+public import LeanClassics.MoebiusSum
+
+
+@[expose] public section
 
 open Complex Filter Topology Asymptotics Set
 open scoped ArithmeticFunction.Moebius

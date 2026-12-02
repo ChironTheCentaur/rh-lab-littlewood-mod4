@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/RHLogUniform.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.RHLogDeriv
+module
+
+public import LeanClassics.RHLogDeriv
+
+
 
 /-!
 # Under RH, the bounds of `RHLogBound` and `RHLogDeriv` hold uniformly in `σ`
@@ -22,6 +26,8 @@ Proof. The proofs of `zeta_exp_bound_of_riemannHypothesis` and
 `RHLogBound.log_bound_general` and `RHLogDeriv.deriv_bound_general` hold for every `σ` with
 `1/2 + η ≤ σ (− δ)` and `σ ≤ 1 + η`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

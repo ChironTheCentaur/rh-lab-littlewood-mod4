@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SelbergZero.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.SelbergAux
+module
+
+public import LeanClassics.SelbergAux
+
+
 
 /-!
 # Selberg's mean square under RH: the zero sum in mean square
@@ -25,6 +29,8 @@ double sum by `8 ∑_ρ m_ρ |ĝ(γ)|² ∑_ρ' m_ρ'/(1 + (γ − γ')²)`, and
 finish. This replaces the unit-interval kernel `min(1, 1/|γ − γ'|)` (which loses a factor `log`) by
 `1/(1 + (γ − γ')²)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Topology
 open scoped Interval

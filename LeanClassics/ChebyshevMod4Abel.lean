@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ChebyshevMod4Abel.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.ChebyshevMod4MeanSquare
-import LeanClassics.ChebyshevMod4Prime
+module
+
+public import LeanClassics.ChebyshevMod4MeanSquare
+public import LeanClassics.ChebyshevMod4Prime
+
+
 
 /-!
 # From `ψ(x, χ₄)` to `Σ χ₄(k) Λ(k)/log k`: the Abel remainder under GRH(χ₄)
@@ -24,6 +28,8 @@ Proof of the last: split `[2, x]` at `y = x^{1/3}`. Below `y` the trivial bound 
 
 So the pointwise GRH bound (which loses `log³`) is never used: only R2's mean square.
 -/
+
+@[expose] public section
 
 open MeasureTheory Set Filter Topology
 open scoped Interval

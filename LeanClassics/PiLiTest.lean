@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/PiLiTest.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.VonKoch
+module
+
+public import LeanClassics.VonKoch
+
+
 
 /-!
 # The test function for Ingham's method on `π − Li`
@@ -24,6 +28,8 @@ Since `log n ≥ log 2 > 2/5`, the prime side of the explicit formula for `k_v` 
 
 and `‖paperFT g_v (γ − i/2)‖ (1 + |γ|) ≤ ε(v)` with `ε(v) → 0` NOT depending on `δ` (`norm_g_le`).
 -/
+
+@[expose] public section
 
 open MeasureTheory Complex Set Filter Topology
 open scoped Real

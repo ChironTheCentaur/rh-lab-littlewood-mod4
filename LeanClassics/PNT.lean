@@ -14,8 +14,13 @@ the three standard axioms). From it:
   (Mathlib's `primeCounting_eq_theta_div_log_add_integral`) and splitting ∫₂ˣ at √x;
 * ψ(x) ~ x, θ(x) ~ x, π(x) ~ x/log x, and p_n ~ n log n.
 -/
-import LeanClassics.PiCriterion
-import Zeta23.FromPNTPlus.MediumPNT
+module
+
+public import LeanClassics.PiCriterion
+public import Zeta23.FromPNTPlus.MediumPNT
+
+
+@[expose] public section
 
 open Real Filter Asymptotics MeasureTheory Set Topology
 

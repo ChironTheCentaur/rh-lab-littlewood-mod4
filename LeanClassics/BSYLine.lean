@@ -13,7 +13,12 @@ s = 1/2 + i t with t = ψ(u) = cot(u)/2, and |ds|/|s|² = dθ on the circle (θ 
   ∫_ℝ H(1/2 + it) / (1/4 + t²) dt = 2π · circleAverage (H ∘ toS) 0 1,
 with the left side integrable iff H ∘ toS is circle integrable on the unit circle.
 -/
-import LeanClassics.BSYJensen
+module
+
+public import LeanClassics.BSYJensen
+
+
+@[expose] public section
 
 open Complex Real Set Filter MeasureTheory
 

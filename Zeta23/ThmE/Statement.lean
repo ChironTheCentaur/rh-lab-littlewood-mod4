@@ -33,10 +33,15 @@ about L(s,χ), discharged from Mathlib elsewhere in the repository — [thm:E] p
 abstract `ZeroConfig`; (3) the parameters (parity κ, coefficients χ(n)) for the ε-form statements
 of Theorem E (fixed λ ∈ (0,1), then 2/3, 1/2, 3/4), which are proved in Zeta23/ThmE/Final.lean.
 -/
-import Zeta23.ThmE.Hypotheses
-import Zeta23.Defs.Counting
-import Mathlib.NumberTheory.LSeries.DirichletContinuation
-import Mathlib.Analysis.Analytic.Order
+module
+
+public import Zeta23.ThmE.Hypotheses
+public import Zeta23.Defs.Counting
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import Mathlib.Analysis.Analytic.Order
+
+
+@[expose] public section
 
 open scoped BigOperators ComplexConjugate
 open Complex Set

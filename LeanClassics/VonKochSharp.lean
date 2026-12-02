@@ -16,7 +16,12 @@ log x − η, η = x^{-1/2}) and zeta23's Weil explicit formula, with two sharpe
   Γ-integral is ≤ K₁/θ² (A + B) using ∫ (1 + |r|)^{-1-δ} dr = 2/δ.
 Then ‖k′‖₁^{1−θ}‖k″‖₁^θ ≤ 20c²M η^{−θ} = 20c²M e^{1/2}, and every error term is O(√x log² x).
 -/
-import LeanClassics.VonKoch
+module
+
+public import LeanClassics.VonKoch
+
+
+@[expose] public section
 
 open Complex Filter Topology MeasureTheory Set
 open LeanClassics.VonKoch

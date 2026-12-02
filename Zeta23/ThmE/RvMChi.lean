@@ -25,8 +25,13 @@ Decomposition (mirrors the Riemann–von Mangoldt argument for ζ; each piece in
    fold by Λ(1−s̄,χ) = ε(χ)·conj Λ(s,χ) (ε drops out of Λ'/Λ), Γ-side = ∫μ_χ (GammaFactsChi),
    Backlund for L via g(z) = (L(z+iT,χ)+L(z−iT,χ̄))/2, non-ordinate perturbation.
 -/
-import Zeta23.ThmE.LocalCountChi
-import Zeta23.ThmE.MainTermChi
+module
+
+public import Zeta23.ThmE.LocalCountChi
+public import Zeta23.ThmE.MainTermChi
+
+
+@[expose] public section
 
 open Complex Set DirichletCharacter
 

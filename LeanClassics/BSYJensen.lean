@@ -20,8 +20,13 @@ This file proves the radius-r form (r < 1), with Mathlib's Jensen formula
 and the criterion RH ⇔ circleAverage (log‖g‖) 0 r = 0 for every 0 < r < 1.
 The boundary case r = 1, which is the integral over the critical line, is `LeanClassics.BSY.Boundary`.
 -/
-import LeanClassics.PsiCriterion
-import LeanClassics.RHLindelof
+module
+
+public import LeanClassics.PsiCriterion
+public import LeanClassics.RHLindelof
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeromorphicOn
 

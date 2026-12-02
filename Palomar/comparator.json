@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "ChebyshevBias.littlewood_mod_four_sign_changes",
+    "ChebyshevBias.knapowski_turan_natural_density_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/PiLiPrime.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.PiLiTest
-import LeanClassics.PiLiOmegaPM
+module
+
+public import LeanClassics.PiLiTest
+public import LeanClassics.PiLiOmegaPM
+
+
 
 /-!
 # The prime side of Ingham's method on `π − Li`
@@ -21,6 +25,8 @@ So if `π(n) ≤ Li(n) + a` for all large `n` (any constant `a`; `a = li 2` give
 (`Pi_sub_primeCounting_le`), `c_v (P − M) ≤ C₀` with `C₀` independent of `δ` and `v`
 (`prime_side_le`).
 -/
+
+@[expose] public section
 
 open MeasureTheory Set Filter Topology
 open scoped Real ArithmeticFunction.vonMangoldt

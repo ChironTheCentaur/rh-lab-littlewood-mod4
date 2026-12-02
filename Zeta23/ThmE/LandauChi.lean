@@ -18,8 +18,13 @@ Zeta23.WeilEF.logDeriv_partial_fraction_disk.  Simpler than the ζ-case: L(·,χ
 over the whole disk and fully explicit (8q(|Im|+3)); the center lower bound is
 LGrowth.LFunction_lower_bound_two (1/3).
 -/
-import Zeta23.WeilEF.Landau
-import Zeta23.ThmE.LGrowth
+module
+
+public import Zeta23.WeilEF.Landau
+public import Zeta23.ThmE.LGrowth
+
+
+@[expose] public section
 
 noncomputable section
 

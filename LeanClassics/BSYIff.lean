@@ -19,7 +19,12 @@ shifted identity `line_integral_shift` gives
 and dominated convergence (majorant from `log_norm_zeta_ge`, the RH monotonicity, and the polynomial
 bound `norm_riemannZeta₁_le`) moves the limit inside; the term log|s − 1| integrates to 0.
 -/
-import LeanClassics.BSYShift
+module
+
+public import LeanClassics.BSYShift
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeasureTheory Topology
 

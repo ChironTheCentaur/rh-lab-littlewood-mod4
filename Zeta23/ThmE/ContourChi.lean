@@ -17,10 +17,15 @@ weighted argument principle Zeta23.Analytic.rectangleIntegral'_mul_logDeriv.
 Runs with f := completedLSym χ = q^{s/2}·completedLFunction χ (symmetrized form:
 same zeros; cleanest functional equation completedLSym_one_sub).
 -/
-import Zeta23.ThmE.VerticalLineChi
-import Zeta23.ThmE.CountByIntegralChi
-import Zeta23.ThmE.SeamL
-import Zeta23.Analytic.RectangleLogDeriv
+module
+
+public import Zeta23.ThmE.VerticalLineChi
+public import Zeta23.ThmE.CountByIntegralChi
+public import Zeta23.ThmE.SeamL
+public import Zeta23.Analytic.RectangleLogDeriv
+
+
+@[expose] public section
 
 noncomputable section
 

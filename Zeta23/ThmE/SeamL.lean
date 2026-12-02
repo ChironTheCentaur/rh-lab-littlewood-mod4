@@ -32,13 +32,18 @@ Contents:
   • `L_reflect_zero`, `L_mult_reflect`, `LSeam.one_le_mult_holds`, `LSeam.finite_window_holds`,
     and the package `LSeam_of : 1 < q → χ.IsPrimitive → LSeam χ`.
 -/
-import Zeta23.ThmE.Statement
-import Zeta23.ZetaReflect
-import Mathlib.NumberTheory.LSeries.Nonvanishing
-import Mathlib.NumberTheory.MulChar.Lemmas
-import Mathlib.Analysis.Complex.ReImTopology
-import Mathlib.Analysis.Normed.Module.Connected
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+module
+
+public import Zeta23.ThmE.Statement
+public import Zeta23.ZetaReflect
+public import Mathlib.NumberTheory.LSeries.Nonvanishing
+public import Mathlib.NumberTheory.MulChar.Lemmas
+public import Mathlib.Analysis.Complex.ReImTopology
+public import Mathlib.Analysis.Normed.Module.Connected
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+
+
+@[expose] public section
 
 open Complex Set Filter Topology DirichletCharacter
 open scoped ComplexConjugate

@@ -17,7 +17,12 @@ for re s ∈ [1/2, 3/2]: Λ'/Λ_sym = L'/L + (arch)' /arch (logDeriv_completedLS
 norm_logDeriv_archChi_le); for re s < 1/2 reflect with logDeriv_completedLSym_one_sub_conj
 (s ↦ 1 − conj s keeps the imaginary part); then length × sup and log²(q(j+10))/(1+(j+7)²) → 0.
 -/
-import Zeta23.ThmE.FullLineChiProof
+module
+
+public import Zeta23.ThmE.FullLineChiProof
+
+
+@[expose] public section
 
 noncomputable section
 

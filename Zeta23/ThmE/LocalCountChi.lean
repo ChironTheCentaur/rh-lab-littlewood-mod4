@@ -19,11 +19,16 @@ Route: halve by Zeta23.ZeroConfig.N_le_two_mul_half
 c₀ = 2+(t+½)i, r = .84, R = .95, with Zeta23.ThmE.LFunction_growth_right / LFunction_lower_bound_two;
 L(·,χ) is entire for χ ≠ 1, so no pole bookkeeping and no |t| ≥ 4 split.
 -/
-import Zeta23.ThmE.LGrowth
-import Zeta23.ThmE.Statement
-import Zeta23.RvM.Halving
-import Zeta23.RvM.ReZeroCount
-import Zeta23.FromPNTPlus.StrongPNTPrefix
+module
+
+public import Zeta23.ThmE.LGrowth
+public import Zeta23.ThmE.Statement
+public import Zeta23.RvM.Halving
+public import Zeta23.RvM.ReZeroCount
+public import Zeta23.FromPNTPlus.StrongPNTPrefix
+
+
+@[expose] public section
 
 open Complex Set DirichletCharacter
 

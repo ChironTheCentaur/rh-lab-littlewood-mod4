@@ -17,8 +17,13 @@ with ζ's density ν_X replaced by ν_{X,χ} and ℓ₁ by ℓ_{1,χ} ([thm:E] p
 The hypothesis is discharged by the §5-χ generalization elsewhere in the repository; it is an
 explicit hypothesis of the Theorem E assembly, never a Lean axiom.
 -/
-import Zeta23.ThmE.Hypotheses
-import Zeta23.PrimeSideTemp
+module
+
+public import Zeta23.ThmE.Hypotheses
+public import Zeta23.PrimeSideTemp
+
+
+@[expose] public section
 
 open Real Filter
 

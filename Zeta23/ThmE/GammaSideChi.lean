@@ -19,10 +19,15 @@ logDeriv arch = (log q)/2 + logDeriv Γℝ(·+κ) is holomorphic on Re s > 0 and
   Re[(log q)/2 − (log π)/2 + ψ(¼ + κ/2 + it/2)/2] = π·μ_χ(t)   (μ_χ = Zeta23.ThmE.muq κ q).
 This is the analogue of Zeta23/RvM/GammaSide.lean for L(s,χ).
 -/
-import Zeta23.ThmE.Hypotheses
-import Zeta23.RvM.GammaSide
-import Mathlib.Analysis.Complex.CauchyIntegral
-import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
+module
+
+public import Zeta23.ThmE.Hypotheses
+public import Zeta23.RvM.GammaSide
+public import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
+
+
+@[expose] public section
 
 open Complex MeasureTheory Set Zeta23.RvM
 open scoped Interval

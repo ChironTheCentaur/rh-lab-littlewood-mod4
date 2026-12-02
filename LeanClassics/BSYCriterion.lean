@@ -19,7 +19,12 @@ Proved here, unconditionally:
 NOT proved here: RH ⇒ I = 0 (equivalently, equality in Fatou's lemma; BSY prove the identity
 I = ∑_{Re ρ > 1/2} log|ρ/(1 − ρ)| with multiplicity).
 -/
-import LeanClassics.BSYBoundary
+module
+
+public import LeanClassics.BSYBoundary
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeasureTheory Topology
 

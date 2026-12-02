@@ -23,10 +23,15 @@ Zeta23/Taper/{Strip,Decay,Fourier}.lean §Generic, Zeta23/Poisson.lean) that the
 Zeta23/Taper.lean specializes to `Taper.phi`.  The Montgomery–Taylor window `ThmD.phiD` is an
 `AdmWindow` with `c = cDT` (Zeta23/ThmD/BridgeD.lean); so is the flat window with `c = cRho ϱ`.
 -/
-import Zeta23.Taper
-import Zeta23.Poisson
-import Zeta23.PrimeSideA.Basic
-import Zeta23.PiFacts
+module
+
+public import Zeta23.Taper
+public import Zeta23.Poisson
+public import Zeta23.PrimeSideA.Basic
+public import Zeta23.PiFacts
+
+
+@[expose] public section
 
 noncomputable section
 

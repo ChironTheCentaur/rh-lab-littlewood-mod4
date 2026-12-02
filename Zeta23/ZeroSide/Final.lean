@@ -20,11 +20,16 @@ Zeta23.Poisson (Params.hasSum_phiHatR_sq = lem:poisson), leaving only the standi
 (hP : P.Valid) and (hwL : 8 * P.w ≤ P.L T) [eq:wrange]; and the `∀ᶠ T` form that
 thmA_abstract consumes (hwL holds eventually since L = λ log(T/2π) → ∞).
 -/
-import Zeta23.ZeroSide
-import Zeta23.Hypotheses.GzGp
-import Zeta23.Taper
-import Zeta23.Poisson
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Zeta23.ZeroSide
+public import Zeta23.Hypotheses.GzGp
+public import Zeta23.Taper
+public import Zeta23.Poisson
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+
+@[expose] public section
 
 noncomputable section
 

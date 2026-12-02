@@ -17,7 +17,12 @@ k ≥ 2 contribute O(1). Abel summation of c(p) = log p/p against 1/log t then g
 and ∫₂ˣ dt/(t log t) = log log x − log log 2, while ∫ R(t)/(t log²t) converges on (2, ∞) with tail
 ≤ K/log x since ∫ₓ^∞ dt/(t log²t) = 1/log x.
 -/
-import Zeta23.Chebyshev
+module
+
+public import Zeta23.Chebyshev
+
+
+@[expose] public section
 
 open Real Finset Filter Asymptotics MeasureTheory Set
 open ArithmeticFunction hiding log

@@ -10,11 +10,16 @@ Copyright (c) 2026 Anthropic, PBC. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
-import Zeta23.ThmE.FullLineChi
-import Zeta23.ThmE.EFLitChi
-import Zeta23.WeilEF.Main
-import Zeta23.ThmE.FullLineChiProof
-import Zeta23.ThmE.FullLineChiAssembly
+module
+
+public import Zeta23.ThmE.FullLineChi
+public import Zeta23.ThmE.EFLitChi
+public import Zeta23.WeilEF.Main
+public import Zeta23.ThmE.FullLineChiProof
+public import Zeta23.ThmE.FullLineChiAssembly
+
+
+@[expose] public section
 
 noncomputable section
 

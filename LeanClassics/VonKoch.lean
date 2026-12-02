@@ -17,10 +17,15 @@ real, and |h(γ)| ≤ min(‖k′‖₁/|γ|, ‖k″‖₁/γ²) ≤ ‖k′‖
 ‖k″‖₁ ≪ x^{1/2}(log x + 1/η), so the zero sum is O(x^{1/2+θ/2} log x) because ∑ m_ρ/|γ|^{1+θ} < ∞
 (`summable_mult_div_im_rpow`). The Γ-integral is bounded the same way using |ψ(1/4 + ir/2)| ≪ log(2 + |r|).
 -/
-import LeanClassics.ZeroExponent
-import LeanClassics.PsiCriterion
-import LeanClassics.RealZeros
-import LeanClassics.Hadamard
+module
+
+public import LeanClassics.ZeroExponent
+public import LeanClassics.PsiCriterion
+public import LeanClassics.RealZeros
+public import LeanClassics.Hadamard
+
+
+@[expose] public section
 
 open Complex Filter Topology MeasureTheory Set
 

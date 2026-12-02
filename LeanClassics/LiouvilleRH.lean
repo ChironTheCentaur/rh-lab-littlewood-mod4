@@ -18,7 +18,12 @@ converge for θ > 1/2. If G(m) = ∑_{k ≤ m} g(k) satisfies |G(m)| ≤ C m^θ,
 C N^θ ∑_a |f(a)| a^{−θ}. With (f, g) = (q, μ) this turns RH's bound on M into one on L; with
 (f, g) = (ν, λ) it turns a bound on L into one on M.
 -/
-import LeanClassics.MertensRH
+module
+
+public import LeanClassics.MertensRH
+
+
+@[expose] public section
 
 open Filter Asymptotics Finset ArithmeticFunction
 open scoped ArithmeticFunction.Moebius ArithmeticFunction.zeta

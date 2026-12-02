@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/PiLiOmegaPM.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.PiLiOmega
-import LeanClassics.Abscissa
+module
+
+public import LeanClassics.PiLiOmega
+public import LeanClassics.Abscissa
+
+
 
 /-!
 # `π(x) − Li(x)` is `Ω±(x^θ)` below the real part of any zero; if RH fails it changes sign
@@ -33,6 +37,8 @@ comparing the sum with the integral of the decreasing `1/log t`. So a one-sided 
 gives one for `Π − S` (the lower side for free, the upper side at the cost of `√n log n`, which is
 `O(n^θ)` only for `θ > 1/2`), and `PiLiOmega.riemannZeta_ne_zero_of_bound` applies.
 -/
+
+@[expose] public section
 
 open Filter Topology
 

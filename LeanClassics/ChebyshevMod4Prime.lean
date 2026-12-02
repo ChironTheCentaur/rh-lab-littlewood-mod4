@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ChebyshevMod4Prime.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.ChebyshevMod4Basic
+module
+
+public import LeanClassics.ChebyshevMod4Basic
+
+
 
 /-!
 # The prime side of Ingham's method on `L(s, χ₄)`
@@ -25,6 +29,8 @@ Since `|race n − PiChi n| ≤ C √n / log n` (`exists_abs_race_sub_PiChi_le`,
 
 with `C₀` independent of `δ ∈ (0, 1]` and of `v`. No hypothesis on zeros here.
 -/
+
+@[expose] public section
 
 open MeasureTheory Set Filter Topology
 open scoped Real ArithmeticFunction.vonMangoldt

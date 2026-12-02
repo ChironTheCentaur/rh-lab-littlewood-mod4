@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ChebyshevMod4Real.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.ChebyshevMod4Basic
-import LeanClassics.Polya
+module
+
+public import LeanClassics.ChebyshevMod4Basic
+public import LeanClassics.Polya
+
+
 
 /-!
 # `L(σ, χ₄) > 0` for every real `σ > 0`
@@ -20,6 +24,8 @@ uniformly and is holomorphic on `Re s > 0`. For `Re s > 1` regrouping the absolu
 theorem `G = L(·, χ₄)` on the connected half-plane `Re s > 0` (Mathlib's `LFunction` is entire for `χ₄ ≠ 1`).
 At real `σ > 0` every `g_k(σ)` is a positive real number, so `L(σ, χ₄) = Σ g_k(σ) > 0`.
 -/
+
+@[expose] public section
 
 open Complex Filter Topology LSeries
 

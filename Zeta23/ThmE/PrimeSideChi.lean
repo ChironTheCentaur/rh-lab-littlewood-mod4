@@ -10,9 +10,14 @@ Copyright (c) 2026 Anthropic, PBC. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
-import Zeta23.PrimeSideA.Basic
-import Zeta23.PrimeSideA.Ends
-import Zeta23.ThmE.Hypotheses
+module
+
+public import Zeta23.PrimeSideA.Basic
+public import Zeta23.PrimeSideA.Ends
+public import Zeta23.ThmE.Hypotheses
+
+
+@[expose] public section
 
 open MeasureTheory Real Set Finset
 open scoped BigOperators ArithmeticFunction

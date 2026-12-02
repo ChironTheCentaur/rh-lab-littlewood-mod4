@@ -23,7 +23,12 @@ Convention: we DEFINE cStar in the division-safe sin/cos form
 cStar_eq_tan_form).  For 0 ≤ ϑ ≤ 1/√2 < π/2 the denominator is ≥ cos(1/√2) ≥ 3/4 > 0
 (cos x ≥ 1 − x²/2), so everything is well-behaved on λ ∈ [0,1].
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
+@[expose] public section
 
 noncomputable section
 

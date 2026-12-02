@@ -14,8 +14,13 @@ SPDX-License-Identifier: Apache-2.0
 Zeta23/ThmE/RvMChiDefs.lean — shared vocabulary for the H-RvM(χ) contour argument.
 The half-contour itself is function-agnostic: reuse Zeta23.RvM.halfContour.
 -/
-import Zeta23.ThmE.Statement
-import Zeta23.RvM.Defs
+module
+
+public import Zeta23.ThmE.Statement
+public import Zeta23.RvM.Defs
+
+
+@[expose] public section
 
 noncomputable section
 

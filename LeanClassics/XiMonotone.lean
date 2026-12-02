@@ -14,7 +14,12 @@ increasing in σ on (1/2, ∞). The "if" direction is proved here from plain mon
 (⇐) A zero β + iγ with β > 1/2 and monotonicity force ξ = 0 on (1/2, β] + iγ, infinitely many zeros
     in a bounded window.
 -/
-import LeanClassics.Lagarias
+module
+
+public import LeanClassics.Lagarias
+
+
+@[expose] public section
 
 open Complex
 

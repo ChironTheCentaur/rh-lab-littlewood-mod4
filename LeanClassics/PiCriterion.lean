@@ -18,7 +18,12 @@ have exact analogues for t ↦ t and Li, obtained by the fundamental theorem of 
 Subtracting, π − Li is expressed through θ(t) − t and θ − x through π − Li, and
 ∫₂ˣ t^{r−1} dt ≤ x^r/r bounds the integrals.
 -/
-import LeanClassics.VonKoch
+module
+
+public import LeanClassics.VonKoch
+
+
+@[expose] public section
 
 open Filter Asymptotics MeasureTheory Set Real
 

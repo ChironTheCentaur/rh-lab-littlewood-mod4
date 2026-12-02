@@ -7,8 +7,12 @@ The definitions partialDensity and HasDensity in this file are formal-conjecture
 (FormalConjecturesForMathlib/Data/Set/Density.lean at commit 9097e2f9; Copyright The Formal Conjectures Authors,
 Apache License, Version 2.0), specialised to ℕ with A = Set.univ, bodies verbatim.
 -/
-import LeanClassics.ChebyshevMod4Abel
-import LeanClassics.ChebyshevMod4Ingham
+module
+
+public import LeanClassics.ChebyshevMod4Abel
+public import LeanClassics.ChebyshevMod4Ingham
+
+
 
 /-!
 # Knapowski–Turán modulo 4 under GRH(χ₄): the lead set does not have natural density 1
@@ -33,6 +37,8 @@ unchanged: `Re Z_χ(v) ≥ −B` eventually, for every `δ` with `B` independent
 No Fejér change is needed: the exceptional set is absorbed inside the width-`δ` average that `w` already takes.
 The pointwise GRH bound for `ψ(x, χ₄)` (which loses `log³`) is never used.
 -/
+
+@[expose] public section
 
 open MeasureTheory Set Filter Topology
 open scoped Interval

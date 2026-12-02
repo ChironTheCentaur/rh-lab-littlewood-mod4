@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ChebyshevMod4Basic.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.PiLiPrime
+module
+
+public import LeanClassics.PiLiPrime
+
+
 
 /-!
 # The prime race modulo 4: definitions and the passage to `Σ χ₄(n) Λ(n)/log n`
@@ -29,6 +33,8 @@ imported later).
 No hypothesis. Everything later in the ladder (Ingham's method on `L(s, χ₄)`, Landau's one-sided theorem) works
 with `PiChi`; this file is the bridge back to the formal-conjectures statement.
 -/
+
+@[expose] public section
 
 open Filter
 open scoped ArithmeticFunction.vonMangoldt

@@ -22,9 +22,14 @@ the χ/conj(χ) leg assignment forced by the paper's ν-side display P_{X,χ} (�
 Conventions: h := paperFT k (h(z) = ∫k(u)e^{izu}du); κ = (1−χ(−1))/2; no pole terms (Λ(s,χ)
 entire for primitive χ, q > 1); coefficients c n = (coeff χ) n (the character values ℕ → ℂ).
 -/
-import Zeta23.ThmE.PrimeSideChi
-import Zeta23.ExplicitFormula
-import Zeta23.ExplicitFormula.Bridge
+module
+
+public import Zeta23.ThmE.PrimeSideChi
+public import Zeta23.ExplicitFormula
+public import Zeta23.ExplicitFormula.Bridge
+
+
+@[expose] public section
 
 noncomputable section
 

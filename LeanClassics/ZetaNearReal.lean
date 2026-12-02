@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ZetaNearReal.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # For `σ > 1`, `ζ(σ + it)` comes arbitrarily close to `ζ(σ)` for arbitrarily large `t`
@@ -20,6 +24,8 @@ Proof. Simultaneous Dirichlet approximation (`exists_simultaneous_approx`, by pi
 `(n + 1)^{−it}` is within `2π/Q` of `1`. Then
 `|ζ(σ + it) − ζ(σ)| ≤ (2π/Q) ζ(σ) + 2 ∑_{n ≥ N} (n + 1)^{−σ}`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

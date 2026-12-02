@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/PsiSign.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.Polya
-import LeanClassics.Hardy
+module
+
+public import LeanClassics.Polya
+public import LeanClassics.Hardy
+
+
 
 /-!
 # ψ(n) − n changes sign infinitely often
@@ -29,6 +33,8 @@ So `g(s) = s L(A, s + 1) + E(s)` is holomorphic on `Re s > 0` and equals `−ζ'
 Comparing analytic orders of `h` and `h'` as in `PsiOmega.riemannZeta_ne_zero_of_lt_re` shows that ζ
 has no zeros with `Re s > 0`, against Hardy's zeros on `Re s = 1/2`.
 -/
+
+@[expose] public section
 
 open Complex Filter Topology LSeries
 

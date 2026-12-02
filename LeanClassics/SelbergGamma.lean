@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SelbergGamma.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.SelbergAux
-import LeanClassics.NymanPlancherel
+module
+
+public import LeanClassics.SelbergAux
+public import LeanClassics.NymanPlancherel
+
+
 
 /-!
 # Selberg's mean square under RH: the Γ-integral in mean square
@@ -24,6 +28,8 @@ the Fourier transform of `φ = ĝ · gB`. `integral_norm_sq_Hz_le`: if `ĝ` is c
 (Plancherel, `Nyman.Plancherel.integral_norm_sq_fourier`; `|gB(r)| ≤ Cd log(2 + |r|)`). A pointwise
 bound on the Γ-term would lose a factor `log²` here; the mean square does not.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Topology FourierTransform
 

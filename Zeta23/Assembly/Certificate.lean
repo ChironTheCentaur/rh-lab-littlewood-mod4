@@ -18,7 +18,12 @@ inequality is eventually at least (2 − κ − ε)N(T,2T)  (every ε > 0).  At 
 paper's H(λ₁).  The arithmetic lives entirely in the two moment hypotheses; no prime side, no
 zero-counting formula and no explicit formula is consumed here.
 -/
-import Zeta23.Assembly
+module
+
+public import Zeta23.Assembly
+
+
+@[expose] public section
 
 open Filter Asymptotics Topology Real RHLinalg
 

@@ -4,11 +4,15 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ChebyshevMod4Ingham.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.ChebyshevMod4EF
-import LeanClassics.PiLiFejer
-import LeanClassics.ZetaNearReal
-import Zeta23.ThmE.RvMChi
-import Zeta23.XiPrime.ZeroCount.Basic
+module
+
+public import LeanClassics.ChebyshevMod4EF
+public import LeanClassics.PiLiFejer
+public import LeanClassics.ZetaNearReal
+public import Zeta23.ThmE.RvMChi
+public import Zeta23.XiPrime.ZeroCount.Basic
+
+
 
 /-!
 # Littlewood's theorem modulo 4 under GRH for `L(s, χ₄)`
@@ -33,6 +37,8 @@ Main results, all under `GRHchi4` (formal-conjectures' `hGRH`, GRH for `L(s, χ�
 
 A zero at `s = 1/2` (ordinate `0`) is allowed throughout.
 -/
+
+@[expose] public section
 
 open MeasureTheory Complex Set Filter Topology
 open scoped Real

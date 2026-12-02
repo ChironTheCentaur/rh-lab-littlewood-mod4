@@ -4,7 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/LandauNonneg.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
+@[expose] public section
 
 open Complex LSeries
 

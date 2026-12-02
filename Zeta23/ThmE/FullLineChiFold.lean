@@ -21,9 +21,14 @@ zero_sum_limit (ZeroSumLimit.lean):
  • the finite zero sums Σ_{|γ|<R_j} m_ρ H(ρ) → the absolutely convergent tsum over LZeros
    (EF_zero_sum_summable_chi).
 -/
-import Zeta23.ThmE.FullLineChi
-import Zeta23.WeilEF.FullLine
-import Zeta23.ThmE.FoldChi
+module
+
+public import Zeta23.ThmE.FullLineChi
+public import Zeta23.WeilEF.FullLine
+public import Zeta23.ThmE.FoldChi
+
+
+@[expose] public section
 
 open Complex MeasureTheory Set Topology Filter DirichletCharacter
 open scoped ComplexConjugate

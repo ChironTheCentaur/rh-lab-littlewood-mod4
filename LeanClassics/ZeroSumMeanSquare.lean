@@ -4,10 +4,14 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ZeroSumMeanSquare.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.SelbergZero
-import LeanClassics.SelbergGamma
-import Zeta23.WeilEF.ZeroSummability
-import Zeta23.Tail
+module
+
+public import LeanClassics.SelbergZero
+public import LeanClassics.SelbergGamma
+public import Zeta23.WeilEF.ZeroSummability
+public import Zeta23.Tail
+
+
 
 /-!
 # Zero sums and Γ-integrals in mean square, for any zero configuration
@@ -30,6 +34,8 @@ count `N(t, t + 1] ≤ A₀ log(|t| + 3)`:
   for any continuous bracket `G` with `|G(r)| ≤ Cd log(2 + |r|)` (Plancherel; the proof of
   `Selberg.integral_norm_sq_Hz_le` with `ζ`'s `gammaBracket` replaced by `G`).
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Topology FourierTransform
 open scoped Interval

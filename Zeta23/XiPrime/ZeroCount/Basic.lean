@@ -16,9 +16,14 @@ window arithmetic for an abstract ZeroConfig (window_union, N_add, N_mono, N_uni
 continuity of a logarithmic derivative at an analytic nonvanishing point.  Collected here so that
 ZeroCount/Generic.lean does not need to import the Y := ξ′/Γℝ instances.
 -/
-import Zeta23.XiPrime.Seam
-import Zeta23.Defs.Counting
-import Zeta23.RvM.Halving
+module
+
+public import Zeta23.XiPrime.Seam
+public import Zeta23.Defs.Counting
+public import Zeta23.RvM.Halving
+
+
+@[expose] public section
 
 open Complex Set Filter Topology
 

@@ -27,10 +27,15 @@ The continuation to Re s > 0 uses that the
 Abel integral is a Mellin transform (Mathlib's mellin_differentiableAt_of_isBigO_rpow) + the identity theorem.
 [Dav00 §§ 4, 16; Tit86 §2.1 analogue]
 -/
-import Zeta23.ThmE.SeamL
-import Mathlib.Analysis.MellinTransform
-import Zeta23.RvM.ZetaGrowth
-import Mathlib.NumberTheory.LSeries.SumCoeff
+module
+
+public import Zeta23.ThmE.SeamL
+public import Mathlib.Analysis.MellinTransform
+public import Zeta23.RvM.ZetaGrowth
+public import Mathlib.NumberTheory.LSeries.SumCoeff
+
+
+@[expose] public section
 
 open Complex Set MeasureTheory Filter Topology DirichletCharacter
 

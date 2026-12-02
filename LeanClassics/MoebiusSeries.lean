@@ -15,7 +15,12 @@ M(N) = ∑_{n ≤ N} μ(n) and S_σ(N) = ∑_{n ≤ N} μ(n) n^{−σ}.
 * M(N) = S_σ(N) N^σ − ∑_{n<N} S_σ(n)((n+1)^σ − n^σ). If S_σ converges it is bounded by B, and the
   sum telescopes, so |M(N)| ≤ 2B N^σ; σ = 1/2 + ε and Littlewood's criterion give RH.
 -/
-import LeanClassics.MertensRH
+module
+
+public import LeanClassics.MertensRH
+
+
+@[expose] public section
 
 open Filter Topology Asymptotics
 open scoped ArithmeticFunction.Moebius

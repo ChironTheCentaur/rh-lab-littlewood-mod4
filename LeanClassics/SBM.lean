@@ -27,7 +27,12 @@ unit circle of H ∘ A ∘ toS with A(s) = 1/2 + c(s − 1/2) (`SBMDisc`). For H
   and dominated convergence δ → 0 (majorant from `BSY.abs_log_norm_R_shift_le`).
 For Thm 2, the term log|−1/2 + it| averages to log(a + 1/2) (`circleAverage_log_norm_A_sub_one`).
 -/
-import LeanClassics.SBMDisc
+module
+
+public import LeanClassics.SBMDisc
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeasureTheory Topology
 

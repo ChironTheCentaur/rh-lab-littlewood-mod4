@@ -4,8 +4,13 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/LiouvilleLSeries.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.MoebiusLSeries
-import LeanClassics.LiouvilleSeries
+module
+
+public import LeanClassics.MoebiusLSeries
+public import LeanClassics.LiouvilleSeries
+
+
+@[expose] public section
 
 open Complex Filter Topology Asymptotics Set ArithmeticFunction
 open scoped ArithmeticFunction.Moebius

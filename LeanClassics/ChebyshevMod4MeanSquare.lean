@@ -4,9 +4,13 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ChebyshevMod4MeanSquare.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.ZeroSumMeanSquare
-import LeanClassics.Selberg
-import LeanClassics.ChebyshevMod4EF
+module
+
+public import LeanClassics.ZeroSumMeanSquare
+public import LeanClassics.Selberg
+public import LeanClassics.ChebyshevMod4EF
+
+
 
 /-!
 # The local mean square of `ψ(x, χ₄)` under GRH for `L(s, χ₄)`
@@ -38,6 +42,8 @@ inequality with weights `e^{−j/2}` sums the windows geometrically.
 
 The hypothesis `GRHchi4` enters only through `gammaOf_eq` (the zeros' ordinates are real).
 -/
+
+@[expose] public section
 
 open Complex Filter Topology MeasureTheory Set
 open scoped Interval

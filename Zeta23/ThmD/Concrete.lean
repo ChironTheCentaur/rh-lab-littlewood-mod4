@@ -19,12 +19,17 @@ Core-flipped §5 results into the DataD/FactsD interface of Zeta23/ThmD/Traces.l
 (gD_deriv_facts, jD_close et al.).  End product: TracesBoundsD for the concrete window, via
 tracesBoundsD_of_factsD.
 -/
-import Zeta23.PrimeSideA
-import Zeta23.PrimeSideB.Concrete
-import Zeta23.PrimeSideB.Traces
-import Zeta23.ThmD.Traces
-import Zeta23.ThmD.BridgeD
-import Zeta23.ThmD.PP
+module
+
+public import Zeta23.PrimeSideA
+public import Zeta23.PrimeSideB.Concrete
+public import Zeta23.PrimeSideB.Traces
+public import Zeta23.ThmD.Traces
+public import Zeta23.ThmD.BridgeD
+public import Zeta23.ThmD.PP
+
+
+@[expose] public section
 
 noncomputable section
 

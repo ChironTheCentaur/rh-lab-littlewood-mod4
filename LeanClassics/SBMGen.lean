@@ -32,7 +32,12 @@ sends the line Re s = 1/2 to Re s = b:
   `SBMGen.log_norm_zeta_ge`, both proved from "no zeros right of b" alone (`SBMGenBase`).
 For Thm 2, (a/π) ∫ log|b − 1 + it| / (a² + t²) dt = log(a − b + 1) (`sbm_log_lineb_sub_one`).
 -/
-import LeanClassics.SBMGenDisc
+module
+
+public import LeanClassics.SBMGenDisc
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeasureTheory Topology
 

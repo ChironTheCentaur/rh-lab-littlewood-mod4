@@ -21,17 +21,22 @@ local count = localCountChi.
 The assembly is proved once, q-uniformly (`mainChi_uniform_aux`, absolute constants, log scale
 log(q(T+2))); the per-χ headline `mainChi` is its corollary.
 -/
-import Zeta23.ThmE.LGrowth
-import Zeta23.ThmE.Statement
-import Zeta23.ThmE.Hypotheses
-import Zeta23.ThmE.LocalCountChi
-import Zeta23.ThmE.GammaSideChi
-import Zeta23.ThmE.CountByIntegralChi
-import Zeta23.ThmE.FoldChi
-import Zeta23.ThmE.RvMChiDefs
-import Zeta23.Assembly
-import Zeta23.ThmE.ReZeroCountChi
-import Zeta23.ThmE.GammaFactsChiProof
+module
+
+public import Zeta23.ThmE.LGrowth
+public import Zeta23.ThmE.Statement
+public import Zeta23.ThmE.Hypotheses
+public import Zeta23.ThmE.LocalCountChi
+public import Zeta23.ThmE.GammaSideChi
+public import Zeta23.ThmE.CountByIntegralChi
+public import Zeta23.ThmE.FoldChi
+public import Zeta23.ThmE.RvMChiDefs
+public import Zeta23.Assembly
+public import Zeta23.ThmE.ReZeroCountChi
+public import Zeta23.ThmE.GammaFactsChiProof
+
+
+@[expose] public section
 
 open Complex Set DirichletCharacter MeasureTheory
 

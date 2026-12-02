@@ -1,0 +1,100 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: 'Chebyshev''s Bias Modulo 4: Littlewood''s Sign Changes and Kaczorowski''s Refutation of Knapowski–Turán'
+  description: 'Complete Lean 4 / Mathlib formalization of both solved theorems in google-deepmind/formal-conjectures
+    (FormalConjectures/Wikipedia/ChebyshevBias.lean): (1) Littlewood''s (1914) unconditional theorem that
+    π(n; 4, 3) - π(n; 4, 1) changes sign infinitely often (ChebyshevBias.littlewood_mod_four_sign_changes);
+    and (2) Kaczorowski''s (1995) conditional refutation of the Knapowski–Turán conjecture: assuming GRH
+    for L(s, χ₄), the set {n ∈ ℕ | π(n; 4, 1) < π(n; 4, 3)} does not have natural density 1 (ChebyshevBias.knapowski_turan_natural_density_false).
+    The proofs develop the χ₄ explicit formula, Landau''s oscillation theorem, Ingham''s smoothed Dirichlet-integral
+    method for L(s, χ₄), and an L² mean-square control on the exceptional set.'
+  authors:
+  - Skyler Niedzielski
+  license: Apache-2.0
+  responsible_maintainers:
+  - Skyler Niedzielski
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11N13
+  - 11M06
+  - 11M26
+sources:
+- title: Sur la distribution des nombres premiers
+  authors:
+  - John Edensor Littlewood
+  type: paper
+  location: C. R. Acad. Sci. Paris 158 (1914), 1869-1872
+  relationship: formalizes
+  author_endorsement: n/a
+  note: Proves infinitely many sign changes of π(n; 4, 3) - π(n; 4, 1).
+- title: On the distribution of primes (mod 4)
+  authors:
+  - Jerzy Kaczorowski
+  type: paper
+  location: Analysis 15(2) (1995), 159-171
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: Disproves Knapowski–Turán's natural-density-1 conjecture under GRH for L(s, χ₄).
+- title: Zeta23 and PrimeNumberTheoremAnd analytic number theory modules
+  authors:
+  - Alex Kontorovich
+  - Terence Tao
+  - Anthropic PBC
+  type: repository
+  location: Adapted Zeta23/ and FromPNTPlus/ modules included in this repository
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Provides explicit-formula and analytic number theory infrastructure used by LeanClassics/ChebyshevMod4*.
+completeness:
+  scope: partial
+  note: Proves both solved theorems (littlewood_mod_four_sign_changes unconditionally and knapowski_turan_natural_density_false
+    under GRH for L(s, χ₄)) in FormalConjectures/Wikipedia/ChebyshevBias.lean. Open unconditional Rubinstein–Sarnak
+    logarithmic-density conjectures are not claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude Opus
+    - Gemini
+    framework: Antigravity agentic Lean 4 workflow
+    tool_setup: Human-directed AI proof-engineering workflow using Lean 4.35.0, Mathlib, verbatim statement-matching
+      audits against google-deepmind/formal-conjectures, and local axiom audits.
+    cost:
+      wall_time: not tracked
+      spend_usd: subscription-based
+      hardware: local machine
+    prompting_notes: Formalized the χ₄ explicit formula, Landau oscillation theorem, Ingham's kernel-smoothed
+      contradiction, and L² exceptional-set control under density-1 assumption.
+  spend_usd: subscription-based
+  notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
+    formalization, with automated statement-fidelity and axiom checks.
+fidelity:
+  divergences: None relative to FormalConjectures/Wikipedia/ChebyshevBias.lean; Nat.primeCountingMod,
+    Set.HasDensity, chebyshevModFourLeadSet, and both theorem statements match verbatim.
+review:
+  status: self-assessed
+  reviewers:
+  - Skyler Niedzielski
+  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
+    cleanly under Lean 4.35.0, and audited with #print axioms.'
+alignment:
+  namespace: ChebyshevBias
+  statements:
+  - source: Littlewood (1914), infinite sign changes of π(n; 4, 3) - π(n; 4, 1)
+    lean: ChebyshevBias.littlewood_mod_four_sign_changes
+    module: Palomar.Solution
+    status: proved
+    note: Delegates to LeanClassics.ChebyshevMod4.littlewood_mod_four_sign_changes.
+  - source: Kaczorowski (1995), refutation of Knapowski–Turán natural density 1 under GRH(χ₄)
+    lean: ChebyshevBias.knapowski_turan_natural_density_false
+    module: Palomar.Solution
+    status: proved
+    note: Delegates to LeanClassics.ChebyshevMod4.knapowski_turan_natural_density_false.
+acknowledgements: Built on Lean 4, Mathlib, problem statements from google-deepmind/formal-conjectures,
+  and adapted analytic number theory infrastructure from PrimeNumberTheoremAnd and Zeta23 (Anthropic PBC).

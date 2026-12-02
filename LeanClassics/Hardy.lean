@@ -18,9 +18,14 @@ bounded, contradicting N(0,T) → ∞.
 
 The statements below mention only Mathlib's `riemannZeta`, `Complex.re` and `analyticOrderAt`.
 -/
-import Zeta23.Unconditional
-import Zeta23.FinalMult
-import Zeta23.Main
+module
+
+public import Zeta23.Unconditional
+public import Zeta23.FinalMult
+public import Zeta23.Main
+
+
+@[expose] public section
 
 open Filter
 

@@ -17,12 +17,17 @@ All ζ-side templates are named in each docstring; the f-generic machinery
 (vertical_line_shift, norm_Hfn_le, exists_far_point, FoldChi, LGrowth) is proved
 elsewhere in the repository.
 -/
-import Zeta23.ThmE.ContourChi
-import Zeta23.ThmE.LocalCountChi
-import Zeta23.ThmE.GzGpChi
-import Zeta23.WeilEF.GoodHeights
-import Zeta23.ThmE.LandauChi
-import Zeta23.WeilEF.ZeroSummabilityGen
+module
+
+public import Zeta23.ThmE.ContourChi
+public import Zeta23.ThmE.LocalCountChi
+public import Zeta23.ThmE.GzGpChi
+public import Zeta23.WeilEF.GoodHeights
+public import Zeta23.ThmE.LandauChi
+public import Zeta23.WeilEF.ZeroSummabilityGen
+
+
+@[expose] public section
 
 noncomputable section
 

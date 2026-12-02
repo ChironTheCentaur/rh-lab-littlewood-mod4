@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/RHLogDeriv.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.RHLogBound
+module
+
+public import LeanClassics.RHLogBound
+
+
 
 /-!
 # Under RH, `ζ'/ζ(σ + it) = O((log t)^{2 − 2σ + ε})` for `1/2 < σ < 1`
@@ -20,6 +24,8 @@ exponent at that radius (`a^{1−θ} b^θ` increases with `θ` once `a ≤ b`). 
 circle of radius `δ` about `z₂ = σ − σ₁` gives `|ζ'/ζ(σ + it)| = |J'(z₂)| ≤ a^{1−θ} b^θ / δ`,
 and the choices `δ, η ≤ ε/8` make `θ ≤ 2 − 2σ + ε`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

@@ -14,9 +14,14 @@ Regions: Re s ≥ 2 (PNT+'s 3-4-1 inequality `ZetaInvBound1`); 1 ≤ Re s ≤ 2,
 `ZetaInvBnd`, `ZetaInvBound2`); 1/2 + δ ≤ Re s ≤ 1, |Im s| large (under RH, `RHLogUniform`); and the
 remaining compact rectangle, where (s − 1)ζ(s) is continuous and, under RH, zero-free.
 -/
-import LeanClassics.BSYMono
-import LeanClassics.RHLogUniform
-import Zeta23.RvM.ZetaGrowth
+module
+
+public import LeanClassics.BSYMono
+public import LeanClassics.RHLogUniform
+public import Zeta23.RvM.ZetaGrowth
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric
 

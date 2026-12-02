@@ -14,7 +14,12 @@ Hadamard (1893): the nontrivial zeros of ζ have exponent of convergence 1. Over
 ∑ log(k+3)/k^a < ∞. (⇒) compares with ∑ m_ρ/γ, which diverges (`not_summable_mult_div_im`):
 only finitely many zeros have γ < 1, and γ^a ≤ γ for γ ≥ 1, a ≤ 1.
 -/
-import LeanClassics.ZeroSums
+module
+
+public import LeanClassics.ZeroSums
+
+
+@[expose] public section
 
 open Filter Asymptotics
 open Zeta23 Zeta23.RvM

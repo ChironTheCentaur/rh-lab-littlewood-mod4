@@ -20,8 +20,13 @@ log(qT/2π) + 2log2 − 1, and λ₁ = L/ℓ_{1,χ} → λ as q is fixed").  The
 are reused verbatim — only the λ₁/ℓ₁-dependent steps and the prime-side identification change.
 Every constant below may depend on q (q fixed; recorded for [rem:otherL](i)).
 -/
-import Zeta23.Assembly
-import Zeta23.ThmE.TracesHypChi
+module
+
+public import Zeta23.Assembly
+public import Zeta23.ThmE.TracesHypChi
+
+
+@[expose] public section
 
 open Filter Asymptotics Topology Real
 

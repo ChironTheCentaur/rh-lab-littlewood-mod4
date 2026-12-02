@@ -22,9 +22,14 @@ Data/Facts → TracesBounds pipeline with TWO changes (paper §7.1):
 Conclusion: TracesBoundsD (Zeta23/ThmD/AssemblyD.lean) with ratio constant
 cRatio λ₁ a b J = λ₁a²/(b + λ₁²J).
 -/
-import Zeta23.PrimeSideB
-import Zeta23.ThmD.AssemblyD
-import Zeta23.ThmD.PP
+module
+
+public import Zeta23.PrimeSideB
+public import Zeta23.ThmD.AssemblyD
+public import Zeta23.ThmD.PP
+
+
+@[expose] public section
 
 noncomputable section
 

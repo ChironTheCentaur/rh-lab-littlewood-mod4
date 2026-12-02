@@ -12,7 +12,12 @@ the part d ≤ a is at most N/K. For a < d ≤ N, ⌊N/d⌋ < K and ∑_{a<d≤N
 while summation by parts gives ∑_{a<d≤N} μ(d)/d = M(N)/(N+1) − M(a)/(a+1) + ∑_{a<d≤N} M(d)/(d(d+1)).
 With |M(n)| ≤ ηn + C_η both are ≤ ηN·O(K) + O_η,K(1), so |m(N)| ≤ 1/K + O(η K) + o(1).
 -/
-import LeanClassics.Landau
+module
+
+public import LeanClassics.Landau
+
+
+@[expose] public section
 
 open Real Filter Finset Topology
 

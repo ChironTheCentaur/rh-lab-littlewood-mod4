@@ -16,8 +16,13 @@ Zeta23/ThmD/Limit.lean — Theorem D endgame: the exact-constant limit.
  (L2) the concrete window data converges: cRatio(λ₁(T), a_D(T), b_D(T), J_D(T)) → c*_λ as T → ∞;
  (L3) the λ → 1⁻ ε-step for the three Theorem-D rates (HD, 2c*−1, c*), by the Lipschitz bound.
 -/
-import Zeta23.ThmD.Concrete
-import Zeta23.Assembly
+module
+
+public import Zeta23.ThmD.Concrete
+public import Zeta23.Assembly
+
+
+@[expose] public section
 
 open Filter Real Topology
 

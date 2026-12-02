@@ -15,8 +15,13 @@ Zeta23/ThmD/WindowLocalHyps.lean — every admissible window satisfies `LocalHyp
 Zeta23/ThmD/PsiC.lean (ψ-majorant integrals), field by field; `b ≥ 1/2` is an input (it is a
 property of the particular window — for `φ_D` it holds for large `T`, see BridgeD.lean).
 -/
-import Zeta23.ThmD.WindowCore
-import Zeta23.ThmD.PsiC
+module
+
+public import Zeta23.ThmD.WindowCore
+public import Zeta23.ThmD.PsiC
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -15,7 +15,12 @@ nonnegative functions M(w) − log‖g(r_n w)‖, where M is the integrable majo
 point w ≠ 1 of the circle, log‖g(r_n w)‖ → log‖g(w)‖ if g(w) ≠ 0, and → −∞ if g(w) = 0 (zeros of g
 are isolated), so the liminf of the integrands dominates M(w) − log‖g(w)‖ everywhere but at w = 1.
 -/
-import LeanClassics.BSYBound
+module
+
+public import LeanClassics.BSYBound
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeasureTheory Topology
 

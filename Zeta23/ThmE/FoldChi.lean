@@ -23,8 +23,13 @@ Folding the rectangle ∂([−1,2]×[T₁,T₂]) onto its right half exactly as 
   N_χ(T₁,T₂) = (1/π)·Im(halfContour (logDeriv (completedLSym χ)) T₁ T₂)
 for good heights T₁ ≤ T₂ of any sign (Zeta23.RvM.halfContour reused verbatim).
 -/
-import Zeta23.ThmE.CountByIntegralChi
-import Zeta23.RvM.Fold
+module
+
+public import Zeta23.ThmE.CountByIntegralChi
+public import Zeta23.RvM.Fold
+
+
+@[expose] public section
 
 open Complex MeasureTheory Set intervalIntegral DirichletCharacter
 open scoped ComplexConjugate

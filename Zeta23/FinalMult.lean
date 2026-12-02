@@ -22,12 +22,17 @@ moment κ(λ) = 1/λ + λ/3 as Theorem A gives, for Mathlib's riemannZeta with N
 (Zeta23/Final.lean has the Cauchy–Schwarz forms of the same statements, with 1/2 and 3/4)
 plus the fixed-λ forms (constants H(λ) = 2 − κ(λ) and G(λ) := 3/2 − κ(λ)/2) and cumulative forms.
 -/
-import Zeta23.Final
-import Zeta23.Assembly.SeamMult
-import Zeta23.Assembly.Certificate
-import Zeta23.Assembly.CertificateC3
-import Zeta23.ZeroSide.Final
-import Zeta23.ThmD.Limit
+module
+
+public import Zeta23.Final
+public import Zeta23.Assembly.SeamMult
+public import Zeta23.Assembly.Certificate
+public import Zeta23.Assembly.CertificateC3
+public import Zeta23.ZeroSide.Final
+public import Zeta23.ThmD.Limit
+
+
+@[expose] public section
 
 noncomputable section
 

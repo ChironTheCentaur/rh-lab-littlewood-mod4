@@ -21,8 +21,13 @@ in place of g = R ∘ toS (the case c = 1, δ = 0):
   (mean value property at radius r < 1 and dominated convergence r → 1, majorant from
   `BSY.norm_riemannZeta₁_le` above and `BSY.exists_log_norm_R_ge` below).
 -/
-import LeanClassics.BSYIff
-import LeanClassics.RealZeros
+module
+
+public import LeanClassics.BSYIff
+public import LeanClassics.RealZeros
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeasureTheory Topology MeromorphicOn
 

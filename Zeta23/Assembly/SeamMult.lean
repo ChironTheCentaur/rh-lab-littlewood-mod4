@@ -17,8 +17,13 @@ seamA pattern: Â → Ĝ = Â + Ê (tail perturbation, c-generic) and I′ → (
   seamA_mult3 : 6trĜ − ‖Ĝ‖² − 3N − 5·NII − B(6 + 2√‖Ĝ‖² + B) ≤ 2·N_d(T,2T)   [c = 3]
 feeding Assembly/Certificate's count_certificate (c=2) and count_certificate_c3.
 -/
-import Zeta23.Assembly
-import Zeta23.ZeroSide.Mult
+module
+
+public import Zeta23.Assembly
+public import Zeta23.ZeroSide.Mult
+
+
+@[expose] public section
 
 open RHLinalg
 

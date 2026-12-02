@@ -18,8 +18,13 @@ symmetrised function g(z) := (L(z+iT,χ) + L(z−iT,χ⁻¹))/2 (entire; = Re L(
 LFunction_conj), growth for χ and χ⁻¹ from LFunction_growth_right, and no pole
 bookkeeping — hence two-sided in the height T.
 -/
-import Zeta23.ThmE.BacklundChi
-import Zeta23.RvM.ReZeroCount
+module
+
+public import Zeta23.ThmE.BacklundChi
+public import Zeta23.RvM.ReZeroCount
+
+
+@[expose] public section
 
 open Complex Set Metric Zeta23.RvM
 

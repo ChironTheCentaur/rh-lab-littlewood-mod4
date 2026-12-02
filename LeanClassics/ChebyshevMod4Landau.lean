@@ -4,9 +4,13 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ChebyshevMod4Landau.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.ChebyshevMod4Real
-import LeanClassics.ChebyshevMod4Ingham
-import LeanClassics.PiLiOmega
+module
+
+public import LeanClassics.ChebyshevMod4Real
+public import LeanClassics.ChebyshevMod4Ingham
+public import LeanClassics.PiLiOmega
+
+
 
 /-!
 # Landau's method on `L(s, χ₄)`: the prime race modulo 4 changes sign infinitely often, with no hypothesis
@@ -36,6 +40,8 @@ Then the race (`race n = π(n;4,1) − π(n;4,3)`), by cases on GRH for `L(s, χ
 Final, NO hypothesis: `frequently_race_gt`, `frequently_race_lt` (`Ω±(√n / log n)` with every constant),
 `race_sign_changes`, and `littlewood_mod_four_sign_changes` in formal-conjectures' wording.
 -/
+
+@[expose] public section
 
 open Complex Filter Topology LSeries
 

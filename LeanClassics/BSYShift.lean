@@ -16,7 +16,12 @@ of |log‖g_δ(rw)‖| on the unit circle, so dominated convergence (r → 1) gi
 and, on the line,
   ∫ log‖(s − 1)ζ(s)‖ at s = 1/2 + δ + it, divided by (1/4 + t²), dt = 2π log‖δ ζ(1 + δ)‖.
 -/
-import LeanClassics.BSYLower
+module
+
+public import LeanClassics.BSYLower
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeasureTheory Topology
 

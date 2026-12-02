@@ -20,8 +20,13 @@ real symmetric."  Exactly as for ζ: instantiate the hypothesis ExplicitFormulaP
 GpChi (Zeta23/ThmE/AssemblyQ.lean) because φ̂ is real on ℝ (Zeta23.GzGp.phiHat_ofReal) and nuXc is
 real-valued by construction.  Consumed by the thmE gates (hGzGp).
 -/
-import Zeta23.Hypotheses.GzGp
-import Zeta23.ThmE.AssemblyQ
+module
+
+public import Zeta23.Hypotheses.GzGp
+public import Zeta23.ThmE.AssemblyQ
+
+
+@[expose] public section
 
 open scoped ComplexConjugate
 open Complex MeasureTheory Set

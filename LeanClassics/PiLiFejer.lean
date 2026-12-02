@@ -4,9 +4,13 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/PiLiFejer.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import Mathlib
-import Zeta23.ExplicitFormula
-import Zeta23.Poisson.PaperFT
+module
+
+public import Mathlib
+public import Zeta23.ExplicitFormula
+public import Zeta23.Poisson.PaperFT
+
+
 
 /-!
 # The Fejér weight
@@ -21,6 +25,8 @@ For `T > 0` let `tri T u = max 0 (1 − |u|/T)` (the triangle on `[−T, T]`) an
 So `W` is a nonnegative weight whose Fourier transform is supported in `[−T, T]`: averaging a
 function of `v` against `W(v − v₁)` multiplies the frequency `γ` by `tri T γ`, which kills `|γ| ≥ T`.
 -/
+
+@[expose] public section
 
 open MeasureTheory Complex Set Filter
 open scoped Real FourierTransform

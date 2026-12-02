@@ -17,10 +17,15 @@ good_heights_chi (FullLineChi), horizontal_vanish_chi (HorizontalChi),
 verticals_eq_chi + zero_sum_limit_chi (FullLineChiFold), and the χ majorant pack
 (FullLineChiProof).  Template: Zeta23/WeilEF/FullLineAssembly.lean.
 -/
-import Zeta23.ThmE.FullLineChiProof
-import Zeta23.ThmE.FullLineChiFold
-import Zeta23.ThmE.HorizontalChi
-import Zeta23.WeilEF.FullLineAssembly
+module
+
+public import Zeta23.ThmE.FullLineChiProof
+public import Zeta23.ThmE.FullLineChiFold
+public import Zeta23.ThmE.HorizontalChi
+public import Zeta23.WeilEF.FullLineAssembly
+
+
+@[expose] public section
 
 noncomputable section
 

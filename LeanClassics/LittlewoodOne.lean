@@ -33,11 +33,16 @@ Source: J. E. Littlewood, C. R. Acad. Sci. Paris 154 (1912), 263–266; Titchmar
 zeta-function*, §14.8–14.9. Both from memory, not re-read; the proof here follows the smoothed-Perron route above,
 not Littlewood's or Titchmarsh's.
 -/
-import LeanClassics.RHLogUniform
-import Zeta23.FromPNTPlus.MediumPNT
-import Zeta23.FromPNTPlus.ZetaConj
-import LeanClassics.MertensSecond
-import Zeta23.Chebyshev
+module
+
+public import LeanClassics.RHLogUniform
+public import Zeta23.FromPNTPlus.MediumPNT
+public import Zeta23.FromPNTPlus.ZetaConj
+public import LeanClassics.MertensSecond
+public import Zeta23.Chebyshev
+
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 open scoped ArithmeticFunction.vonMangoldt

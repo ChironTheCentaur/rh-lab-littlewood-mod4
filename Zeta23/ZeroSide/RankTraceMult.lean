@@ -20,8 +20,13 @@ imported rank_trace_ineq) with the termwise scalar step (p−n)² ≥ cp + g_c(p
 (Schur) for PSD M, Σ_j g_c(M_jj) ≤ Σ_i g_c(μ_i(M)) by Jensen along the doubly stochastic |U_ji|², and (transfer) the nonzero spectra
 of WWᴴ and WᴴW agree — implemented as Σ_i g(λ_i(WWᴴ)) = Σ_j g(μ_j(WᴴW)) for g(0)=0 via traces of powers + Lagrange interpolation.
 -/
-import Zeta23.LinAlg
-import Mathlib.LinearAlgebra.Lagrange
+module
+
+public import Zeta23.LinAlg
+public import Mathlib.LinearAlgebra.Lagrange
+
+
+@[expose] public section
 
 noncomputable section
 set_option linter.unusedSectionVars false

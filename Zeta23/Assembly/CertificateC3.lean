@@ -17,7 +17,12 @@ from the seam shape 6·tr Ĝ − ‖Ĝ‖² − 3N − 5NII − B(6 + 2√‖Ĝ�
 carries 5·NII: 3 from −3N(I′) and 2 from 2·#𝒵(I′) ≤ 2N_d + 2NII) and the moment
 hypotheses tr Ĝ ≥ (1−δ)N, ‖Ĝ‖² ≤ (κ+δ)N (every δ > 0), eventually (3/2 − κ/2 − ε)·N ≤ lower.
 -/
-import Zeta23.Assembly.Certificate
+module
+
+public import Zeta23.Assembly.Certificate
+
+
+@[expose] public section
 
 open Filter Asymptotics Topology Real RHLinalg
 

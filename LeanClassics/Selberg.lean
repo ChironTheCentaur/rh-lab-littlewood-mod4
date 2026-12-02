@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/Selberg.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.SelbergKernel
+module
+
+public import LeanClassics.SelbergKernel
+
+
 
 /-!
 # Selberg (1943): primes in almost all short intervals under RH
@@ -32,6 +36,8 @@ with `|m₀ − δ| ≤ 5η` and `H`, `S` the Γ-term and zero sum of `SelbergGa
 `(W − δx)² ≤ 4(100δX + 4 + x F(log x))` with `F = |H|² + |S|²`, and
 `∫_X^{2X} x F(log x) dx ≤ 4X² ∫_{log X}^{log X + 3/2} F ≤ 4X² B δ (log(1/δ) + 1)²`.
 -/
+
+@[expose] public section
 
 open Complex Filter Topology MeasureTheory Set
 open LeanClassics.VonKoch

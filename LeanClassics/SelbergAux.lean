@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SelbergAux.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.Cramer
-import LeanClassics.SBoundRH
+module
+
+public import LeanClassics.Cramer
+public import LeanClassics.SBoundRH
+
+
 
 /-!
 # Selberg's mean square under RH: real-variable lemmas and the local zero sum
@@ -24,6 +28,8 @@ import LeanClassics.SBoundRH
 * `tsum_weight_le`: under RH, `∑_ρ m_ρ δ² log(|γ| + 3)/(1 + δ²γ²) ≤ 6 CK ∫ δ² log²(|t| + 3)/(1 + δ²t²) dt`,
   because the weight at `γ` is at most six times its average against `1/(1 + (t − γ)²)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Topology
 

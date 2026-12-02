@@ -18,9 +18,14 @@ and the statements are two-sided in T.  The zero count (J) `reZeroSetL_card_le` 
 Zeta23/ThmE/ReZeroCountChi.lean; here: (V) the variation half, the σ = 2 side, and the
 assembly `backlund_horizontalChi_of_count`.  Constants may depend on q and χ.
 -/
-import Zeta23.ThmE.LGrowth
-import Zeta23.ThmE.RvMChiDefs
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import Zeta23.ThmE.LGrowth
+public import Zeta23.ThmE.RvMChiDefs
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+
+@[expose] public section
 
 open Complex Set MeasureTheory Real intervalIntegral
 

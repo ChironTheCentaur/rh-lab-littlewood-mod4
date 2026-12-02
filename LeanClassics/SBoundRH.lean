@@ -4,10 +4,14 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SBoundRH.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.SBoundExplicit
-import LeanClassics.LiCriterion
-import LeanClassics.LittlewoodOne
-import Zeta23.XiPrime.ZeroCount.Y
+module
+
+public import LeanClassics.SBoundExplicit
+public import LeanClassics.LiCriterion
+public import LeanClassics.LittlewoodOne
+public import Zeta23.XiPrime.ZeroCount.Y
+
+
 
 /-!
 # Selberg's bound under RH: the zero sums near the critical line
@@ -16,6 +20,8 @@ Under RH every strip zero is `ρ = 1/2 + iγ`, so at `s = σ + iT` with `σ > 1/
   `P(s) := ∑_ρ m_ρ Re 1/(s − ρ) = (σ − 1/2) ∑_ρ m_ρ / |s − ρ|²`,
 and by Hadamard `P(s) = Re(ζ′/ζ(s) + 1/s + 1/(s − 1) + Γℝ′/Γℝ(s))`.
 -/
+
+@[expose] public section
 
 open Complex Set MeasureTheory Filter Topology
 open scoped Interval

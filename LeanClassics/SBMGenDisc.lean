@@ -11,7 +11,12 @@ With δ > b − 1/2 the map A(s) = 1/2 + δ + c(s − 1/2) sends the closed disc
 Re s ≥ 1/2 + δ > b, where `SBMGen.exists_log_norm_R_ge` and `SBMGen.R_ne_zero` replace
 `BSY.exists_log_norm_R_ge` and `BSY.R_ne_zero_of_RH`.
 -/
-import LeanClassics.SBMGenBase
+module
+
+public import LeanClassics.SBMGenBase
+
+
+@[expose] public section
 
 open Complex Real Set Filter Metric MeasureTheory Topology
 

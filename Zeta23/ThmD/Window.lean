@@ -29,10 +29,15 @@ flat-topped, only: φ ∈ C_c² even, 0 ≤ φ ≤ 1, supp φ = [−L/2,L/2], φ
 (so ‖φ'‖₁ ≤ 2, ‖(φ²)'‖₁ ≤ 2), and ‖φ''‖₁, ‖(φ²)''‖₁ ≪ 1" + the moments [eq:abJ] "differ from
 those of v*_λ by O(1/L)".
 -/
-import Zeta23.Taper.Basic
-import Zeta23.Taper.Norms
-import Zeta23.Taper.Decay
-import Zeta23.ThmD.Functional
+module
+
+public import Zeta23.Taper.Basic
+public import Zeta23.Taper.Norms
+public import Zeta23.Taper.Decay
+public import Zeta23.ThmD.Functional
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SelbergKernel.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.SelbergZero
-import LeanClassics.SelbergGamma
+module
+
+public import LeanClassics.SelbergZero
+public import LeanClassics.SelbergGamma
+
+
 
 /-!
 # Selberg's mean square under RH: the window kernels
@@ -23,6 +27,8 @@ The kernel of the explicit formula is `kW P Q = k_Q − k_P` (VonKoch's `k`), wh
 `L + p ≥ 1/2`, `kW(u) = e^{L/2} g(u − L)` (`kW_eq`), so `paperFT kW z = e^{L/2} e^{izL} ĝ(z)`
 (`paperFT_kW`). `ef_identity_W` is zeta23's Weil explicit formula for `kW`.
 -/
+
+@[expose] public section
 
 open Complex Filter Topology MeasureTheory Set
 open LeanClassics.VonKoch

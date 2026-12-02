@@ -15,9 +15,14 @@ Re ψ(a + iy) ≤ log(1 + |y|) + 20 (0 < a < 1), this gives for 1/2 < σ < 1
 hence, for 1/2 ≤ σ ≤ 3/4 and ζ(1/2 + it) ≠ 0,
   log|ζ(σ + it)| ≥ log|ζ(1/2 + it)| − (σ − 1/2) B(t).
 -/
-import LeanClassics.BSYCriterion
-import LeanClassics.Lagarias
-import Zeta23.GammaFacts.Mu
+module
+
+public import LeanClassics.BSYCriterion
+public import LeanClassics.Lagarias
+public import Zeta23.GammaFacts.Mu
+
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

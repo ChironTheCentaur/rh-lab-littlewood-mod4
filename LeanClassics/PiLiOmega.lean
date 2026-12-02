@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/PiLiOmega.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.PsiOmegaPM
+module
+
+public import LeanClassics.PsiOmegaPM
+
+
 
 /-!
 # A one-sided bound on `Π(n) − ∑_{k ≤ n} 1/log k` pushes the zeros of ζ to `Re s ≤ θ`
@@ -29,6 +33,8 @@ with `F` to the right of `s₀` (both have derivative `h'/h`, because `Ψ` stays
 `ℓ` continues `L(B, ·)` to a ball about `w_c`, against Landau's theorem (`LandauNonneg`). So `F` is
 holomorphic on `Re s > θ`, `Ψ` is constant there, and `h = Ψ(2) exp(F) ≠ 0`.
 -/
+
+@[expose] public section
 
 open Complex Filter Topology LSeries
 

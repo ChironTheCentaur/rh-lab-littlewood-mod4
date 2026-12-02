@@ -20,8 +20,13 @@ b = 1/2 proof (`BSYMono`, `BSYLower`) takes from RH, re-proved from the weaker h
   Re ξ'/ξ(u + it) ≤ (8/δ²) Re ξ'/ξ(2 + it) = O(log(2 + |t|)); then Re ζ'/ζ(u + it) = O(log(2 + |t|))
   and integrating in u from σ to 2 gives −log|ζ(σ + it)| = O(log(2 + |t|)).
 -/
-import LeanClassics.SBM
-import Zeta23.FromPNTPlus.MediumPNT
+module
+
+public import LeanClassics.SBM
+public import Zeta23.FromPNTPlus.MediumPNT
+
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

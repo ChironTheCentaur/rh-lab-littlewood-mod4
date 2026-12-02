@@ -27,7 +27,12 @@ case:
 3. ∫ f (ρ_R ⋆ φ) = ∫ ρ(s) F(s/R) ds with F(t) = ∫ f(y) φ(y − t) dy continuous and bounded; as R → ∞ this tends to
    F(0) ∫ ρ = F(0) = ∫ f φ (dominated convergence). So ∫ φ f = 0 for every test function φ, and f = 0 a.e.
 -/
-import LeanClassics.Salem
+module
+
+public import LeanClassics.Salem
+
+
+@[expose] public section
 
 open Complex Set Filter Topology MeasureTheory Asymptotics FourierTransform
 open scoped ContDiff Convolution SchwartzMap

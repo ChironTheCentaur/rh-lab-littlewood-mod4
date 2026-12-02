@@ -19,7 +19,12 @@ f(y) = e^{−iτy} is e^{−sx}·mellin g (s) with s = σ + iτ. So a zero s of 
 solution f(y) = e^{−i Im(s) y} at σ = Re s, which is nowhere zero. Zeros with Re s ≥ 1 do not exist, and
 `Psi.rh_of_no_zeros` reflects the rest through the functional equation.
 -/
-import LeanClassics.PsiCriterion
+module
+
+public import LeanClassics.PsiCriterion
+
+
+@[expose] public section
 
 open Complex Set Filter Topology MeasureTheory Asymptotics
 

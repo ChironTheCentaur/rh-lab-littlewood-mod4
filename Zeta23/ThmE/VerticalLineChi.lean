@@ -15,8 +15,13 @@ Zeta23/ThmE/VerticalLineChi.lean.  The twisted prime side for L(s,χ):
 (1/2π)∫ H(c+it)·(−L'/L)(c+it) dt = Σ_n Λ(n)χ(n)n^{−1/2} k(log n), by the same tilted-inversion
 device as Zeta23/WeilEF/VerticalLine.lean (tilt/tilted_inversion/Hfn_line are k-generic, reused).
 -/
-import Zeta23.WeilEF.VerticalLine
-import Zeta23.ThmE.LandauChi
+module
+
+public import Zeta23.WeilEF.VerticalLine
+public import Zeta23.ThmE.LandauChi
+
+
+@[expose] public section
 
 noncomputable section
 

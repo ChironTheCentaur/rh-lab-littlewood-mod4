@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SBoundPerron.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import Mathlib.Analysis.MellinInversion
-import Mathlib.NumberTheory.LSeries.Basic
+module
+
+public import Mathlib.Analysis.MellinInversion
+public import Mathlib.NumberTheory.LSeries.Basic
+
+
 
 /-!
 # Perron integrals with the kernel `x^w / w²`
@@ -24,6 +28,8 @@ transforms are `1/w²` and `1/(w²(w+a))`. The first is the Perron formula behin
 `∑_{n ≤ x} Λ(n) n^{−s} log(x/n)` (Montgomery–Vaughan, *Multiplicative Number Theory I*, §12.1 and
 §13.2); the second is the residue sum `Res_{w=0} + Res_{w=−a}` for one Hadamard term `1/(s+w−β)`.
 -/
+
+@[expose] public section
 
 open Complex Set MeasureTheory Filter Topology Asymptotics
 

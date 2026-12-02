@@ -22,8 +22,13 @@ Re s ≤ 0), with the same analytic orders on the strip. Hence, for heights T₁
 avoiding the ordinates of zeros,
     (1/2πi) ∮_{∂([−1,2]×[T₁,T₂])} Λ_sym'/Λ_sym = N_χ(T₁,T₂)        (Zeta23.Analytic.rectangleIntegral'_mul_logDeriv).
 -/
-import Zeta23.Analytic.RectangleLogDeriv
-import Zeta23.ThmE.SeamL
+module
+
+public import Zeta23.Analytic.RectangleLogDeriv
+public import Zeta23.ThmE.SeamL
+
+
+@[expose] public section
 
 open Complex Set Topology Filter Real DirichletCharacter
 

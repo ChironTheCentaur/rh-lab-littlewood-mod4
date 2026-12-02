@@ -22,9 +22,14 @@ this matches Mathlib's Abel summation formula (sum_mul_eq_sub_integral_mul₀) d
 concrete g_D = φ_D² ⋆ φ_D² is C¹ with |g_D'| ≤ ‖(φ_D²)'‖₁ ≤ 2 (Window.lean).
 Consumed by the FactsD instance for the Montgomery–Taylor window (sumJ field).
 -/
-import Zeta23.PrimeSideB.PP
-import Zeta23.ThmD.Window
-import Mathlib.NumberTheory.AbelSummation
+module
+
+public import Zeta23.PrimeSideB.PP
+public import Zeta23.ThmD.Window
+public import Mathlib.NumberTheory.AbelSummation
+
+
+@[expose] public section
 
 noncomputable section
 

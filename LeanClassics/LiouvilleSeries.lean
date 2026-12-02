@@ -16,8 +16,13 @@ summation, as in `MoebiusSeries`:
   telescopes, so |A(N)| ≤ 2B N^σ.
 With a = λ, `LiouvilleRH` turns the bound into RH and back.
 -/
-import LeanClassics.LiouvilleRH
-import LeanClassics.MoebiusSeries
+module
+
+public import LeanClassics.LiouvilleRH
+public import LeanClassics.MoebiusSeries
+
+
+@[expose] public section
 
 open Filter Topology Asymptotics
 

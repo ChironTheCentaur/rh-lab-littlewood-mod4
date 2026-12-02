@@ -21,7 +21,12 @@ With η = L log x/√x the main term is L √x log x, and the prime powers p^k (
 contribute O(log x (log x + x^{1/3})), so for L large there is a prime in (x, x e^{2η}] ⊆
 (x, x + 4L √x log x].
 -/
-import LeanClassics.VonKochSharp
+module
+
+public import LeanClassics.VonKochSharp
+
+
+@[expose] public section
 
 open Complex Filter Topology MeasureTheory Set
 open LeanClassics.VonKoch

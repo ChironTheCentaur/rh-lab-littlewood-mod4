@@ -27,12 +27,17 @@ The b = 1/2 corollaries are `LeanClassics.Lagarias.riemannHypothesis_iff_re_logD
 `LeanClassics.SalemConverse.riemannHypothesis_iff_salem` and `LeanClassics.Mertens.littlewood_criterion`,
 re-derived below (`*_of_master`) with the same statements.
 -/
-import LeanClassics.SBMGen
-import LeanClassics.XiMonotone
-import LeanClassics.ZetaContinuation
-import LeanClassics.SalemConverse
-import LeanClassics.MertensCriterion
-import LeanClassics.Hardy
+module
+
+public import LeanClassics.SBMGen
+public import LeanClassics.XiMonotone
+public import LeanClassics.ZetaContinuation
+public import LeanClassics.SalemConverse
+public import LeanClassics.MertensCriterion
+public import LeanClassics.Hardy
+
+
+@[expose] public section
 
 open Complex Filter Asymptotics
 open scoped ArithmeticFunction.Moebius LSeries.notation

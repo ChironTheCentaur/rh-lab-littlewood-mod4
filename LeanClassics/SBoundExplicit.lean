@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SBoundExplicit.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.SBoundPerron
-import LeanClassics.ZetaPartialFractions
+module
+
+public import LeanClassics.SBoundPerron
+public import LeanClassics.ZetaPartialFractions
+
+
 
 /-!
 # The explicit formula behind Selberg's bound for `S(T)`
@@ -16,6 +20,8 @@ import LeanClassics.ZetaPartialFractions
 
   `D(z) = 1/(z−1) − 1/(z+1) − 1/(z+2) − ∑_ρ m_ρ (1/(z−ρ) − 1/(z+2−ρ))`   (absolutely convergent).
 -/
+
+@[expose] public section
 
 open Complex Set MeasureTheory Filter Topology Asymptotics
 

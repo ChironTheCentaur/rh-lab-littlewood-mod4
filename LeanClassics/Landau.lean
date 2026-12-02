@@ -14,7 +14,12 @@ H(N) = −∑_{d ≤ N} μ(d) ψ(N/d). Write ψ(y) = y + R(y). Since ∑_{d ≤ 
 |H(N)| ≤ N + 1 + εN(1 + log N) + C_ε N. Finally |M(N) log N − H(N)| ≤ ∑ log(N/n) = N log N − log N! ≤ N
 (Stirling's lower bound), so |M(N)| ≤ εN + O_ε(N/log N).
 -/
-import LeanClassics.PNT
+module
+
+public import LeanClassics.PNT
+
+
+@[expose] public section
 
 open Real Filter Asymptotics Finset
 

@@ -16,3 +16,6 @@ rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 name = "LittlewoodMod4"
 roots = ["LittlewoodMod4"]
 globs = ["LittlewoodMod4", "LeanClassics.+", "Zeta23.+"]
+
+[[lean_lib]]
+name = "Palomar"

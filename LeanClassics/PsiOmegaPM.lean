@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/PsiOmegaPM.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.PsiSign
+module
+
+public import LeanClassics.PsiSign
+
+
 
 /-!
 # Landau's Ω± theorem for ψ: `ψ(x) − x = Ω±(x^θ)` for every `θ < 1/2`
@@ -22,6 +26,8 @@ Landau's theorem (`LandauNonneg`) pushes the abscissa of `b` down to `1 + θ` (`
 so `g(s) = s L(A, s + 1) + E(s)` continues `−ζ'/ζ − ζ` to `Re s > θ`, and the comparison of the
 analytic orders of `h` and `h'` rules out zeros of ζ there, against Hardy's zeros on `Re s = 1/2`.
 -/
+
+@[expose] public section
 
 open Complex Filter Topology LSeries
 

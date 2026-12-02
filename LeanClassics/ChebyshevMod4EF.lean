@@ -4,11 +4,15 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ChebyshevMod4EF.lean in ChironTheCentaur/rh-lab (a private research repository) at commit b12367333a93441c73f357147939afc7a541964b.
 -/
-import LeanClassics.ChebyshevMod4Prime
-import LeanClassics.PiLiEF
-import Zeta23.ThmE.MainChi
-import Zeta23.ThmE.LocalCountChi
-import Zeta23.WeilEF.ZeroSummability
+module
+
+public import LeanClassics.ChebyshevMod4Prime
+public import LeanClassics.PiLiEF
+public import Zeta23.ThmE.MainChi
+public import Zeta23.ThmE.LocalCountChi
+public import Zeta23.WeilEF.ZeroSummability
+
+
 
 /-!
 # The explicit formula for `L(s, χ₄)` at Ingham's test function
@@ -35,6 +39,8 @@ The hypothesis `GRHchi4` is formal-conjectures' `hGRH` of `knapowski_turan_natur
 `Re s = 1/2` (`gammaOf_eq`). The ordinate `γ = 0` (a zero at `s = 1/2`) is never excluded: every bound is
 in terms of `‖1/2 + iγ‖` and `1 + γ²`.
 -/
+
+@[expose] public section
 
 open MeasureTheory Complex Set Filter Topology
 open scoped Real

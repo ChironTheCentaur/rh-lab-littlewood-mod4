@@ -17,8 +17,13 @@ structure of Zeta23/ZeroSide.lean.  At the level of 𝒵(I′) (abstract ZeroBlo
    c = 3:  6·tr Â − ‖Â‖_F² − 3·N(I′) ≤ 2·#𝒵(I′) = 2·N_d(I′)      (distinct zeros)
 using only ‖v_ρ‖² ≤ aL² (the truncated Poisson sum, no edge leak) and n₊(Q) ≤ p.
 -/
-import Zeta23.ZeroSide
-import Zeta23.ZeroSide.RankTraceMult
+module
+
+public import Zeta23.ZeroSide
+public import Zeta23.ZeroSide.RankTraceMult
+
+
+@[expose] public section
 
 noncomputable section
 set_option linter.unusedSectionVars false

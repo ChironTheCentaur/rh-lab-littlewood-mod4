@@ -15,9 +15,14 @@ Zeta23/ThmD/BridgeD.lean — the Montgomery–Taylor window is an admissible win
 `AdmWindow (phiD ϱ λ L w) L w (cDT ϱ λ)`, using the estimates of Zeta23/ThmD/Window.lean;
 the §5 local hypotheses for the D-data then come from Zeta23/ThmD/WindowCore.lean.
 -/
-import Zeta23.ThmD.WindowLocalHyps
-import Zeta23.ThmD.Window
-import Zeta23.PrimeSideB.Concrete
+module
+
+public import Zeta23.ThmD.WindowLocalHyps
+public import Zeta23.ThmD.Window
+public import Zeta23.PrimeSideB.Concrete
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -20,8 +20,13 @@ replacing F(λ₁) (the flat-top case a=b→1, J→1/3).  The ONLY place Assembl
 endgame uses the flat top is the literal (1/λ₁ + λ₁/3) in N0star_lower_H's hfr hypothesis;
 the abstract-constant copy below is proved by the same argument.
 -/
-import Zeta23.Assembly
-import Zeta23.ThmD.Functional
+module
+
+public import Zeta23.Assembly
+public import Zeta23.ThmD.Functional
+
+
+@[expose] public section
 
 noncomputable section
 
