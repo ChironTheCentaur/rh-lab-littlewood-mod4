@@ -23,7 +23,7 @@ public import Mathlib
 
 Verbatim definitions and statements of `ChebyshevBias.littlewood_mod_four_sign_changes` and
 `ChebyshevBias.knapowski_turan_natural_density_false` from `google-deepmind/formal-conjectures`
-(`FormalConjectures/Wikipedia/ChebyshevBias.lean`).
+(`FormalConjectures/Wikipedia/ChebyshevBias.lean`, commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, where `littlewood_mod_four_sign_changes` is stated unconditionally and `knapowski_turan_natural_density_false` carries `hGRH`).
 -/
 
 @[expose] public section

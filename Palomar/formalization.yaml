@@ -3,12 +3,15 @@ version: v0.4
 project:
   name: 'Chebyshev''s Bias Modulo 4: Littlewood''s Sign Changes and Kaczorowski''s Refutation of Knapowski–Turán'
   description: 'Complete Lean 4 / Mathlib formalization of both solved theorems in google-deepmind/formal-conjectures
-    (FormalConjectures/Wikipedia/ChebyshevBias.lean): (1) Littlewood''s (1914) unconditional theorem that
-    π(n; 4, 3) - π(n; 4, 1) changes sign infinitely often (ChebyshevBias.littlewood_mod_four_sign_changes);
+    (FormalConjectures/Wikipedia/ChebyshevBias.lean, commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53):
+    (1) Littlewood''s (1914) unconditional theorem that π(n; 4, 3) - π(n; 4, 1) changes sign infinitely
+    often (ChebyshevBias.littlewood_mod_four_sign_changes — stated unconditionally upstream at commit
+    9097e2f90e66d2f6244209cb1c07f7120d17ec53 and proved unconditionally here with no GRH hypothesis);
     and (2) Kaczorowski''s (1995) conditional refutation of the Knapowski–Turán conjecture: assuming GRH
     for L(s, χ₄), the set {n ∈ ℕ | π(n; 4, 1) < π(n; 4, 3)} does not have natural density 1 (ChebyshevBias.knapowski_turan_natural_density_false).
     The proofs develop the χ₄ explicit formula, Landau''s oscillation theorem, Ingham''s smoothed Dirichlet-integral
-    method for L(s, χ₄), and an L² mean-square control on the exceptional set.'
+    method for L(s, χ₄), and an L² mean-square control on the exceptional set, adapting analytic infrastructure
+    from anthropics/zeta-23-lean and PrimeNumberTheoremAnd.'
   authors:
   - Skyler Niedzielski
   license: Apache-2.0
@@ -38,16 +41,6 @@ sources:
   relationship: formalizes
   author_endorsement: not-contacted
   note: Disproves Knapowski–Turán's natural-density-1 conjecture under GRH for L(s, χ₄).
-- title: Zeta23 and PrimeNumberTheoremAnd analytic number theory modules
-  authors:
-  - Alex Kontorovich
-  - Terence Tao
-  - Anthropic PBC
-  type: repository
-  location: Adapted Zeta23/ and FromPNTPlus/ modules included in this repository
-  relationship: adapts
-  author_endorsement: not-contacted
-  note: Provides explicit-formula and analytic number theory infrastructure used by LeanClassics/ChebyshevMod4*.
 completeness:
   scope: partial
   note: Proves both solved theorems (littlewood_mod_four_sign_changes unconditionally and knapowski_turan_natural_density_false
@@ -75,14 +68,18 @@ automation:
   notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
     formalization, with automated statement-fidelity and axiom checks.
 fidelity:
-  divergences: None relative to FormalConjectures/Wikipedia/ChebyshevBias.lean; Nat.primeCountingMod,
-    Set.HasDensity, chebyshevModFourLeadSet, and both theorem statements match verbatim.
+  divergences: None relative to FormalConjectures/Wikipedia/ChebyshevBias.lean at commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+    At commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53, `littlewood_mod_four_sign_changes` is already
+    stated unconditionally (without any GRH hypothesis) and `knapowski_turan_natural_density_false` takes
+    `hGRH` as an explicit hypothesis; both statements and supporting definitions (`Nat.primeCountingMod`,
+    `Set.HasDensity`, `chebyshevModFourLeadSet`) match verbatim.
 review:
   status: self-assessed
   reviewers:
   - Skyler Niedzielski
-  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
-    cleanly under Lean 4.35.0, and audited with #print axioms.'
+  notes: 'Both target theorems and their definitions were checked verbatim against google-deepmind/formal-conjectures
+    (FormalConjectures/Wikipedia/ChebyshevBias.lean, commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53),
+    compiled cleanly under Lean 4.35.0, and audited with #print axioms.'
 alignment:
   namespace: ChebyshevBias
   statements:
@@ -98,3 +95,20 @@ alignment:
     note: Delegates to LeanClassics.ChebyshevMod4.knapowski_turan_natural_density_false.
 acknowledgements: Built on Lean 4, Mathlib, problem statements from google-deepmind/formal-conjectures,
   and adapted analytic number theory infrastructure from PrimeNumberTheoremAnd and Zeta23 (Anthropic PBC).
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChebyshevBias.lean
+  relationship: builds-on
+  note: Reproduces `chebyshevModFourLeadSet`, unconditional `littlewood_mod_four_sign_changes`, and conditional
+    `knapowski_turan_natural_density_false` verbatim (both already have these exact hypotheses upstream
+    at this commit).
+- id: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/Data/Nat/Prime/PrimeCounting.lean
+  relationship: builds-on
+  note: Reproduces `Nat.primeCountingMod` verbatim (or equivalent upstream primeCountingMod definition).
+- id: https://github.com/anthropics/zeta-23-lean/tree/e1a4e6508154ea59f030480661590a9fe3018011
+  relationship: adapts
+  note: Adapts a subset of Anthropic PBC's zeta-23-lean (Apache-2.0, `Zeta23/`), ported to Lean v4.35.0
+    / Mathlib `56a005855ea1`, for analytic number theory, explicit-formula, and zeta-function infrastructure.
+- id: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/6a380f0c4658c04a420a9eb00b1ed62a1e3fde01
+  relationship: adapts
+  note: Transitively adapts modules from PrimeNumberTheoremAnd (Apache-2.0, tag v4.32.2) included under
+    `Zeta23/FromPNTPlus/` via zeta-23-lean, preserving upstream file notices and commit provenance.

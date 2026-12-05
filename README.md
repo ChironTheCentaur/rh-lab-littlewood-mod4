@@ -13,9 +13,9 @@ Littlewood (1914): the prime race modulo 4 changes leader infinitely often. With
 
 * `LeanClassics.ChebyshevMod4.littlewood_mod_four_sign_changes`: π(n; 4, 3) > π(n; 4, 1) for infinitely many n,
   **and** π(n; 4, 1) > π(n; 4, 3) for infinitely many n. This is google-deepmind/formal-conjectures'
-  `littlewood_mod_four_sign_changes` (`FormalConjectures/Wikipedia/ChebyshevBias.lean`, commit `9097e2f9`), whose
-  definitions `primeCountingMod` and `chebyshevModFourLeadSet` are copied verbatim, but **without** its `hGRH`
-  hypothesis.
+  `littlewood_mod_four_sign_changes` (`FormalConjectures/Wikipedia/ChebyshevBias.lean`, commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`), whose
+  definitions `primeCountingMod` and `chebyshevModFourLeadSet` and unconditional statement (already stated without
+  `hGRH` at that commit) are copied verbatim.
 * `LeanClassics.ChebyshevMod4.frequently_race_gt` / `frequently_race_lt`: the stronger Ω± form. For every K,
   π(n; 4, 1) − π(n; 4, 3) exceeds K√n / log n infinitely often and falls below −K√n / log n infinitely often.
 
@@ -50,7 +50,7 @@ analytic inputs; we found no proof of the statement itself.
 
 | where | what it has |
 |---|---|
-| google-deepmind/formal-conjectures `ChebyshevBias.lean` | the statement, with hypothesis `hGRH`, proof `sorry` |
+| google-deepmind/formal-conjectures `ChebyshevBias.lean` (commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`) | unconditional `littlewood_mod_four_sign_changes` (proof `sorry`) and conditional `knapowski_turan_natural_density_false` with `hGRH` (proof `sorry`) |
 | senamakel/conjectures-lean `docs/rh-lemmas/targets-analytic.md` | listed as a target, no proof |
 | this package | the statement with no hypothesis, proved |
 
