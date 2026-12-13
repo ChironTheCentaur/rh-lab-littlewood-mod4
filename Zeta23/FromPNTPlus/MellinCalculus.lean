@@ -822,6 +822,7 @@ lemma MellinOfSmooth1a {ν : ℝ → ℝ} (diffν : ContDiff ℝ 1 ν)
     {ε : ℝ} (εpos : 0 < ε) {s : ℂ} (hs : 0 < s.re) :
     𝓜 (fun x ↦ (Smooth1 ν ε x : ℂ)) s =
       s⁻¹ * 𝓜 (fun x ↦ (ν x : ℂ)) (ε * s) := by
+  classical
   let f' : ℝ → ℂ := fun x ↦ DeltaSpike ν ε x
   let f : ℝ → ℂ := fun x ↦ DeltaSpike ν ε x / x
   let g : ℝ → ℂ := fun x ↦ if 0 < x ∧ x ≤ 1 then 1 else 0
@@ -856,26 +857,31 @@ lemma MellinOfSmooth1a {ν : ℝ → ℝ} (diffν : ContDiff ℝ 1 ν)
         have hy : y ∉ Icc (2 ^ (-ε)) (2 ^ ε) := by
           simp only [mem_Icc, not_and, not_le]; exact hS hz.1 <| (div_le_one hz.2).mp hxy
         simp [DeltaSpikeSupport εpos hz.2.le suppν hy]
-    · apply Integrable.piecewise Smeas.nullMeasurableSet ?_ integrableOn_zero
-      simp only [IntegrableOn, Measure.restrict_restrict_of_subset SsubI]
-      apply MeasureTheory.Integrable.mono_measure ?_
-      · apply MeasureTheory.Measure.restrict_mono' SsubT.eventuallyLE le_rfl
-      have : volume.restrict (Tx ×ˢ Ty) = (volume.restrict Tx).prod (volume.restrict Ty) := by
-        rw [Measure.prod_restrict, MeasureTheory.Measure.volume_eq_prod]
-      change Integrable _ (volume.restrict (Tx ×ˢ Ty))
-      conv => rw [this]; lhs; intro; rw [mul_comm]
-      apply MeasureTheory.Integrable.mul_prod (f := fun x ↦ (x : ℂ) ^ (s - 1))
-        (μ := Measure.restrict volume Tx)
-      · simp only [Tx]
-        rw [← IntegrableOn, integrableOn_Ioc_iff_integrableOn_Ioo,
-          intervalIntegral.integrableOn_Ioo_cpow_iff]
-        · simp [hs]
-        · apply rpow_pos_of_pos (by norm_num)
-      · apply (ContinuousOn.div ?_ ?_ ?_).integrableOn_compact isCompact_Icc
-        · exact (DeltaSpikeOfRealContinuous εpos diffν).continuousOn
-        · exact continuous_ofReal.continuousOn
-        · intro x hx; simp only [mem_Icc] at hx; simp only [ofReal_ne_zero]
-          linarith [(by apply rpow_pos_of_pos (by norm_num) : (0 : ℝ) < 2 ^ (-ε))]
+    · dsimp only [F', IntegrableOn]
+      have hpw : IntegrableOn (fun x : ℝ × ℝ ↦ match x with | (x, y) => f y * (x : ℂ) ^ (s - 1)) S
+          (volume.restrict (Ioi 0 ×ˢ Ioi 0)) := by
+        simp only [IntegrableOn, Measure.restrict_restrict_of_subset SsubI]
+        apply MeasureTheory.Integrable.mono_measure ?_
+        · apply MeasureTheory.Measure.restrict_mono' SsubT.eventuallyLE le_rfl
+        have : volume.restrict (Tx ×ˢ Ty) = (volume.restrict Tx).prod (volume.restrict Ty) := by
+          rw [Measure.prod_restrict, MeasureTheory.Measure.volume_eq_prod]
+        change Integrable _ (volume.restrict (Tx ×ˢ Ty))
+        conv => rw [this]; lhs; intro; rw [mul_comm]
+        apply MeasureTheory.Integrable.mul_prod (f := fun x ↦ (x : ℂ) ^ (s - 1))
+          (μ := Measure.restrict volume Tx)
+        · simp only [Tx]
+          rw [← IntegrableOn, integrableOn_Ioc_iff_integrableOn_Ioo,
+            intervalIntegral.integrableOn_Ioo_cpow_iff]
+          · simp [hs]
+          · apply rpow_pos_of_pos (by norm_num)
+        · apply (ContinuousOn.div ?_ ?_ ?_).integrableOn_compact isCompact_Icc
+          · exact (DeltaSpikeOfRealContinuous εpos diffν).continuousOn
+          · exact continuous_ofReal.continuousOn
+          · intro x hx; simp only [mem_Icc] at hx; simp only [ofReal_ne_zero]
+            linarith [(by apply rpow_pos_of_pos (by norm_num) : (0 : ℝ) < 2 ^ (-ε))]
+      have hres := Integrable.piecewise Smeas hpw
+        (g := fun _ => (0 : ℂ)) integrableOn_zero
+      exact hres.congr (Filter.EventuallyEq.of_eq (by ext z; simp only [Set.piecewise]))
 
   have : 𝓜 (MellinConvolution g f') s = 𝓜 g s * 𝓜 f' s := by
     rw [mul_comm, ← MellinConvolutionTransform f' g s
