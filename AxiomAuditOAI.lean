@@ -1,0 +1,5 @@
+import LittlewoodMod4OAI
+
+#print axioms OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+#print axioms LeanClassics.ChebyshevMod4.grh_chi4_via_oai_grh
+#print axioms LeanClassics.ChebyshevMod4.knapowski_turan_natural_density_false_via_oai_grh
